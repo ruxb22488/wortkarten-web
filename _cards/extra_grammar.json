@@ -1,0 +1,1376 @@
+{
+ "topics": [
+  {
+   "lvl": "A1",
+   "t": "国家与语言",
+   "body": "<p>大多数国家名是<b>中性</b>，<b>不加冠词</b>：Deutschland、China、Japan、Frankreich、Italien、Spanien、Österreich、Polen、Russland。表示“去 / 在”时用 <b>nach</b> / <b>in</b>，后面直接跟国家名。</p><ul><li>Ich fahre <b>nach</b> Deutschland. / Ich wohne <b>in</b> Deutschland.</li></ul><p>少数国家名带冠词，必须变格：<b>die</b> Schweiz、<b>die</b> Türkei、<b>die</b> Ukraine、<b>die</b> Slowakei、<b>die</b> Mongolei、<b>der</b> Iran、<b>der</b> Irak、<b>der</b> Libanon；复数国家名 <b>die</b> USA、<b>die</b> Niederlande。</p><ul><li>方向（第四格）：Ich fahre <b>in die</b> Schweiz.</li><li>位置（第三格）：Ich wohne <b>in der</b> Schweiz.</li><li>来源：Er kommt <b>aus der</b> Türkei.</li></ul><p>语言名作名词时是中性：<b>das Deutsch</b>，但通常<b>不加冠词</b>：Ich spreche Deutsch. Ich lerne Chinesisch. “用某种语言说”用 <b>auf</b>：Sag es <b>auf Deutsch</b>.</p>"
+  },
+  {
+   "lvl": "A1",
+   "t": "es gibt + 四格",
+   "body": "<p><b>es gibt</b> 表示“存在、有”，后面的名词<b>永远用第四格</b>，与主语无关。否定用 kein-，提问用 <b>Gibt es …?</b></p><ul><li>Es gibt <b>einen</b> Supermarkt. / Es gibt <b>keine</b> Zeit.</li><li>Gibt es hier <b>einen</b> Bahnhof?</li></ul><p>对比：<b>haben</b> 表示“某人拥有”，主语是人；<b>es gibt</b> 表示“某处存在”。</p><ul><li>Ich <b>habe</b> ein Auto.（我有一辆车）</li><li>In der Stadt <b>gibt es</b> viele Autos.（城里有好多车）</li></ul>"
+  },
+  {
+   "lvl": "A1",
+   "t": "数字与钟点",
+   "body": "<p>钟点前用 <b>um</b>：<b>um</b> 9 Uhr。日期、星期前用 <b>am</b>：<b>am</b> Montag。</p><p>口语钟点以“下一个整点”为参照：</p><ul><li><b>halb drei</b> = 2:30（不是 3:30！）</li><li><b>Viertel nach drei</b> = 3:15</li><li><b>Viertel vor vier</b> = 3:45</li><li><b>fünf vor halb vier</b> = 3:25</li></ul><p>正式场合用 24 小时制：<b>15:45</b> = fünfzehn Uhr fünfundvierzig。问时间：Wie spät ist es? / Wie viel Uhr ist es?</p>"
+  },
+  {
+   "lvl": "A1",
+   "t": "形容词作表语",
+   "body": "<p>形容词作<b>表语</b>（跟在 sein / werden / bleiben 后面）或作<b>状语</b>时，<b>不加词尾</b>，永远用原形。</p><ul><li>Das Zimmer ist <b>klein</b>.（表语）</li><li>Er arbeitet <b>schnell</b>.（状语）</li><li>Die Suppe schmeckt <b>gut</b>.</li></ul><p>只有作<b>定语</b>（放在名词前）时才需要变词尾：ein <b>kleines</b> Zimmer, der <b>gute</b> Wein。这是 A1 最常混的一点：<b>先问“它在名词前面吗”，再决定要不要变。</b></p>"
+  },
+  {
+   "lvl": "A1",
+   "t": "天气表达",
+   "body": "<p>三种基本句型：</p><ul><li><b>Es ist</b> + 形容词：Es ist kalt / warm / heiß / kühl / windig / wolkig / schwül.</li><li><b>Es</b> + 动词：Es regnet. Es schneit. Es donnert. Es blitzt. Es hagelt.</li><li><b>Es gibt</b> + 四格：Es gibt heute ein Gewitter. / Es gibt Regen und Schnee.</li></ul><p>问天气：<b>Wie ist das Wetter heute?</b> 回答可以说：Heute ist es sonnig, aber am Abend wird es kühl.</p>"
+  },
+  {
+   "lvl": "A2",
+   "t": "频率副词",
+   "body": "<p>按频率从高到低：<b>immer</b>（总是）&gt; <b>meistens</b>（大多）&gt; <b>oft</b>（经常）&gt; <b>manchmal</b>（有时）&gt; <b>selten</b>（很少）&gt; <b>nie / niemals</b>（从不）。</p><p>位置：放在<b>变位动词之后</b>、宾语之前。</p><ul><li>Ich trinke <b>oft</b> Kaffee.</li><li>Er kommt <b>manchmal</b> zu spät.</li></ul><p>放在句首时必须<b>倒装</b>（动词占第二位）：<b>Manchmal gehe ich</b> ins Kino.（不是 Manchmal ich gehe …）</p>"
+  },
+  {
+   "lvl": "B1",
+   "t": "让步从句",
+   "body": "<p><b>obwohl / obgleich / obschon</b> 引导让步从句：“虽然……”。从句里<b>变位动词放句末</b>。</p><ul><li><b>Obwohl</b> es regnete, gingen wir spazieren.</li><li>Ich ging zur Arbeit, <b>obwohl</b> ich krank war.</li></ul><p>注意：<b>obwohl</b> 已经表示让步，主句里<b>不能</b>再加 trotzdem（中文思维常犯）。要强调转折可用 <b>trotzdem</b> 单独成句：Es regnete. <b>Trotzdem</b> gingen wir spazieren.</p><p>介词版本：<b>trotz</b> + 第二格，后面只接名词：<b>Trotz</b> des Regens gingen wir spazieren.</p><p><b>auch wenn</b> = “即使”，语气比 obwohl 更强，常用于假设：<b>Auch wenn</b> es regnet, gehe ich joggen.</p>"
+  },
+  {
+   "lvl": "A2",
+   "t": "感官动词",
+   "body": "<p>sehen / hören / fühlen 可以接“<b>宾语 + 不定式</b>”，表示看到、听到某人做某事，不定式放在句末。</p><ul><li>Ich sehe ihn <b>kommen</b>.</li><li>Ich höre die Kinder im Garten <b>singen</b>.</li><li>Ich fühle mein Herz <b>klopfen</b>.</li></ul><p>也可以接 dass 从句：Ich sehe, <b>dass</b> er kommt.</p><p>另外 <b>lassen</b> + 不定式表示“让某事被做”：Ich <b>lasse</b> mein Fahrrad <b>reparieren</b>.（我让人修自行车）</p>"
+  },
+  {
+   "lvl": "A1",
+   "t": "序数词与日期",
+   "body": "<p>序数词由基数词加 <b>-te</b>（1–19）或 <b>-ste</b>（20 起）构成，前面用定冠词：der/die/das <b>erste</b>, <b>zweite</b>, <b>dritte</b>, <b>vierte</b> … <b>zwanzigste</b>。作状语时用 <b>am + -ten</b>。</p>\n<div class=\"tbl-wrap\"><table class=\"g\">\n<tr><th>数字</th><th>序数词</th><th>am …</th></tr>\n<tr><td>1</td><td class=\"de\">der erste</td><td class=\"de\">am ersten</td></tr>\n<tr><td>2</td><td class=\"de\">der zweite</td><td class=\"de\">am zweiten</td></tr>\n<tr><td>3</td><td class=\"de\">der dritte</td><td class=\"de\">am dritten</td></tr>\n<tr><td>7</td><td class=\"de\">der siebte</td><td class=\"de\">am siebten</td></tr>\n<tr><td>8</td><td class=\"de\">der achte</td><td class=\"de\">am achten</td></tr>\n<tr><td>20</td><td class=\"de\">der zwanzigste</td><td class=\"de\">am zwanzigsten</td></tr>\n</table></div>\n<p><b>日期</b>：书面写数字，口语读序数词——<span class=\"de\">am 3. Mai = am dritten Mai</span>。<b>年份</b>：<span class=\"de\">1990 = neunzehnhundertneunzig</span>，<span class=\"de\">2024 = zweitausendvierundzwanzig</span>。</p>\n<p>问日期：<span class=\"de\">Der wievielte ist heute?</span> — <span class=\"de\">Heute ist der 5. Juni.</span></p>"
+  },
+  {
+   "lvl": "A2",
+   "t": "并列连词 und / aber / oder / denn / sondern",
+   "body": "<p>这五个连词都<b>不占句子成分</b>，后面接正常语序（主语 + 变位动词）：</p>\n<div class=\"tbl-wrap\"><table class=\"g\">\n<tr><th>连词</th><th>含义</th><th>例句</th></tr>\n<tr><td class=\"de\">und</td><td>和</td><td class=\"de\">Ich kaufe Brot <b>und</b> ich kaufe Milch.</td></tr>\n<tr><td class=\"de\">aber</td><td>但是</td><td class=\"de\">Ich möchte Tee, <b>aber</b> ich trinke lieber Kaffee.</td></tr>\n<tr><td class=\"de\">oder</td><td>或者</td><td class=\"de\">Kommst du mit <b>oder</b> bleibst du hier?</td></tr>\n<tr><td class=\"de\">denn</td><td>因为</td><td class=\"de\">Er kommt nicht, <b>denn</b> er ist krank.</td></tr>\n<tr><td class=\"de\">sondern</td><td>而是</td><td class=\"de\">Das ist nicht mein Buch, <b>sondern</b> dein Buch.</td></tr>\n</table></div>\n<p><b>sondern</b> 只能接在否定之后，表示“不是……而是……”；单纯转折用 <b>aber</b>。注意 <b>denn</b> 后的语序与 <b>weil</b> 不同：<span class=\"de\">…, denn er ist krank.</span> / <span class=\"de\">…, weil er krank ist.</span></p>"
+  },
+  {
+   "lvl": "B1",
+   "t": "时间从句：als / wenn / seit / während / bis",
+   "body": "<p>时间从句里变位动词放在<b>句末</b>；从句在前时，主句动词紧跟在逗号后（位置 2 被从句占据）。</p>\n<div class=\"tbl-wrap\"><table class=\"g\">\n<tr><th>连词</th><th>用法</th><th>例句</th></tr>\n<tr><td class=\"de\">als</td><td>过去的一次性事件</td><td class=\"de\"><b>Als</b> ich ein Kind war, wohnten wir in Berlin.</td></tr>\n<tr><td class=\"de\">wenn</td><td>现在/将来/过去反复</td><td class=\"de\"><b>Wenn</b> ich Zeit habe, rufe ich dich an.</td></tr>\n<tr><td class=\"de\">seit / seitdem</td><td>自从</td><td class=\"de\"><b>Seitdem</b> wir uns kennen, sind wir Freunde.</td></tr>\n<tr><td class=\"de\">während</td><td>当……的时候（同时）</td><td class=\"de\"><b>Während</b> ich koche, hört er Musik.</td></tr>\n<tr><td class=\"de\">bis</td><td>直到</td><td class=\"de\">Warte hier, <b>bis</b> ich zurückkomme.</td></tr>\n</table></div>\n<p>口语里“过去反复”也常用 <b>wenn</b>：<span class=\"de\">Immer wenn wir in Berlin waren, besuchten wir Oma.</span> 区分口诀：<b>als = 过去一次，wenn = 其余情况</b>。</p>"
+  },
+  {
+   "lvl": "A2",
+   "t": "比较从句 als / wie",
+   "body": "<p><b>不同</b>用 <b>als</b>（前面是比较级），<b>相同</b>用 <b>wie</b>（前面是 so / genauso / ebenso）：</p>\n<ul>\n<li><span class=\"de\">Er ist zwei Jahre <b>älter als</b> ich.</span>（他比我大两岁）</li>\n<li><span class=\"de\">Sie ist <b>genauso groß wie</b> ich.</span>（她和我一样高）</li>\n<li><span class=\"de\">Das Wetter ist heute <b>besser als</b> gestern.</span></li>\n</ul>\n<p>口语中 <b>als ich</b> 常被说成 <b>als wie ich</b>（不规范）；书面语只用 <b>als</b>。比较从句里也可以带动词：<span class=\"de\">Er spricht besser Deutsch, <b>als</b> ich gedacht hatte.</span></p>"
+  },
+  {
+   "lvl": "A2",
+   "t": "指示代词 dieser / jener / der",
+   "body": "<p><b>dieser</b>（这个）、<b>jener</b>（那个）的变格与定冠词词尾相同：</p>\n<div class=\"tbl-wrap\"><table class=\"g\">\n<tr><th></th><th>m.</th><th>f.</th><th>n.</th><th>Pl.</th></tr>\n<tr><td>N</td><td class=\"de\">dieser</td><td class=\"de\">diese</td><td class=\"de\">dieses</td><td class=\"de\">diese</td></tr>\n<tr><td>A</td><td class=\"de\">diesen</td><td class=\"de\">diese</td><td class=\"de\">dieses</td><td class=\"de\">diese</td></tr>\n<tr><td>D</td><td class=\"de\">diesem</td><td class=\"de\">dieser</td><td class=\"de\">diesem</td><td class=\"de\">diesen</td></tr>\n<tr><td>G</td><td class=\"de\">dieses</td><td class=\"de\">dieser</td><td class=\"de\">dieses</td><td class=\"de\">dieser</td></tr>\n</table></div>\n<p>口语里常用 <b>der/die/das</b> 作指示代词，语气更重：<span class=\"de\"><b>Der</b> Mann da ist mein Lehrer.</span> / <span class=\"de\"><b>Das</b> ist meine Schwester.</span></p>"
+  },
+  {
+   "lvl": "A2",
+   "t": "不定代词 man / jemand / etwas",
+   "body": "<p><b>man</b> = “人们、有人”，只有第一格，动词永远用<b>第三人称单数</b>：</p>\n<ul>\n<li><span class=\"de\"><b>Man</b> spricht hier Deutsch.</span>（这里说德语）</li>\n<li><span class=\"de\">Wie sagt <b>man</b> das auf Deutsch?</span></li>\n</ul>\n<div class=\"tbl-wrap\"><table class=\"g\">\n<tr><th>词</th><th>含义</th><th>例句</th></tr>\n<tr><td class=\"de\">jemand / niemand</td><td>有人 / 没人</td><td class=\"de\"><b>Niemand</b> ist zu Hause.</td></tr>\n<tr><td class=\"de\">etwas / nichts</td><td>某事 / 没什么</td><td class=\"de\">Ich habe <b>etwas</b> Wichtiges zu sagen.</td></tr>\n<tr><td class=\"de\">alle / alles</td><td>所有人 / 一切</td><td class=\"de\"><b>Alle</b> sind da. / <b>Alles</b> ist gut.</td></tr>\n<tr><td class=\"de\">viele / wenige</td><td>许多 / 少数</td><td class=\"de\"><b>Viele</b> Studierende arbeiten nebenbei.</td></tr>\n</table></div>\n<p>man 的其他格用 <b>einem / einen / einer</b>：<span class=\"de\">Man hilft <b>einem</b> Freund.</span></p>"
+  },
+  {
+   "lvl": "B1",
+   "t": "形容词名词化",
+   "body": "<p>形容词/分词可以当名词用，<b>首字母大写</b>，变格照旧按形容词词尾：</p>\n<div class=\"tbl-wrap\"><table class=\"g\">\n<tr><th>类型</th><th>例</th><th>说明</th></tr>\n<tr><td>指人（der/die）</td><td class=\"de\">der Deutsche, ein Deutscher; der Erwachsene; der Bekannte</td><td>按形容词变格</td></tr>\n<tr><td>指物（das）</td><td class=\"de\">das Neue, das Beste, das Alte</td><td>中性，指抽象事物</td></tr>\n<tr><td>不定代词 + 形容词</td><td class=\"de\">etwas Kaltes, nichts Gutes, viel Neues</td><td>etwas/nichts/viel + -es</td></tr>\n</table></div>\n<ul>\n<li><span class=\"de\">Die <b>Alten</b> brauchen Hilfe.</span>（老人们需要帮助）</li>\n<li><span class=\"de\">Ich möchte etwas <b>Kaltes</b> trinken.</span></li>\n<li><span class=\"de\">Er ist <b>Deutscher</b>, sie ist <b>Deutsche</b>.</span></li>\n</ul>\n<p>注意与“形容词 + 名词”的区别：<span class=\"de\">der deutsche Mann → der Deutsche</span>。</p>"
+  },
+  {
+   "lvl": "B1",
+   "t": "过去完成时（Plusquamperfekt）",
+   "body": "<p>结构：<b>hatte / war + 过去分词（Partizip II）</b>，表示“过去的过去”，常与 <b>nachdem</b> 连用：</p>\n<div class=\"tbl-wrap\"><table class=\"g\">\n<tr><th></th><th>haben</th><th>sein</th></tr>\n<tr><td>ich</td><td class=\"de\">hatte</td><td class=\"de\">war</td></tr>\n<tr><td>du</td><td class=\"de\">hattest</td><td class=\"de\">warst</td></tr>\n<tr><td>er/sie/es</td><td class=\"de\">hatte</td><td class=\"de\">war</td></tr>\n<tr><td>wir</td><td class=\"de\">hatten</td><td class=\"de\">waren</td></tr>\n<tr><td>ihr</td><td class=\"de\">hattet</td><td class=\"de\">wart</td></tr>\n<tr><td>sie/Sie</td><td class=\"de\">hatten</td><td class=\"de\">waren</td></tr>\n</table></div>\n<ul>\n<li><span class=\"de\"><b>Nachdem</b> ich gegessen <b>hatte</b>, ging ich schlafen.</span></li>\n<li><span class=\"de\"><b>Als</b> wir ankamen, <b>war</b> der Zug schon <b>abgefahren</b>.</span></li>\n</ul>\n<p>用 haben 还是 sein，与现在完成时完全一致（移动/状态变化用 sein）。</p>"
+  },
+  {
+   "lvl": "B1",
+   "t": "情态动词的完成时",
+   "body": "<p>情态动词的完成时用 <b>Ersatzinfinitiv（替代不定式）</b>：<b>haben + 实义动词不定式 + 情态动词原形</b>，不用过去分词。</p>\n<ul>\n<li><span class=\"de\">Ich <b>habe</b> gestern nicht kommen <b>müssen</b>.</span>（我昨天不必来）</li>\n<li><span class=\"de\">Er <b>hat</b> das nicht tun <b>wollen</b>.</span></li>\n<li><span class=\"de\">Sie <b>hat</b> den Brief schreiben <b>müssen</b>.</span></li>\n</ul>\n<p>表<b>推测</b>时用普通分词：<span class=\"de\">Er muss krank <b>gewesen sein</b>.</span>（他当时一定病了）/ <span class=\"de\">Sie kann es <b>vergessen haben</b>.</span></p>\n<p>注意语序：从句里替代不定式放最后——<span class=\"de\">…, weil ich nicht habe kommen <b>können</b>.</span>（口语也可 <span class=\"de\">…, weil ich nicht kommen <b>können habe</b>.</span>）</p>"
+  },
+  {
+   "lvl": "B2",
+   "t": "分词作状语（Partizip I / II）",
+   "body": "<p><b>Partizip I</b>（不定式 + d）表<b>同时、主动</b>；<b>Partizip II</b> 表<b>被动、已完成</b>。它们可以单独作状语，也能带宾语/状语扩展：</p>\n<ul>\n<li><span class=\"de\"><b>Lächelnd</b> sagte sie Guten Morgen.</span>（笑着）</li>\n<li><span class=\"de\"><b>Aus dem Fenster schauend</b> beobachtete sie die Straße.</span></li>\n<li><span class=\"de\"><b>Von den Eltern unterstützt</b>, konnte er studieren.</span>（在父母支持下）</li>\n<li><span class=\"de\"><b>In Berlin angekommen</b>, rief er seine Mutter an.</span></li>\n</ul>\n<p>分词状语可改写成从句：<span class=\"de\">Weil er von den Eltern unterstützt wurde, konnte er studieren.</span> 学术写作里用它压缩句子，但主语必须与主句一致（否则成“垂悬分词”）。</p>"
+  },
+  {
+   "lvl": "B1",
+   "t": "条件句 falls / sonst",
+   "body": "<p><b>falls</b> = wenn（如果），引导从句，动词句末；<b>sonst</b> = 否则，连接主句：</p>\n<ul>\n<li><span class=\"de\"><b>Falls</b> es morgen regnet, bleiben wir zu Hause.</span></li>\n<li><span class=\"de\">Beeil dich, <b>sonst</b> kommen wir zu spät.</span></li>\n<li><span class=\"de\">Ich gehe mit, <b>falls</b> ich Zeit habe.</span></li>\n</ul>\n<p>非现实条件用虚拟式 II（已单独讲）：<span class=\"de\">Wenn ich Zeit hätte, würde ich mitkommen.</span> <b>falls</b> 多用于真实、可能发生的条件，语气比 wenn 稍正式。</p>"
+  },
+  {
+   "lvl": "A2",
+   "t": "名词性物主代词 meiner / deiner …",
+   "body": "<p>物主代词不带名词单独用时，词尾变化与形容词相同（阳性 -er，阴性 -e，中性 -es/-s）：</p>\n<div class=\"tbl-wrap\"><table class=\"g\">\n<tr><th></th><th>m.</th><th>f.</th><th>n.</th><th>Pl.</th></tr>\n<tr><td>我的</td><td class=\"de\">meiner</td><td class=\"de\">meine</td><td class=\"de\">meines / meins</td><td class=\"de\">meine</td></tr>\n<tr><td>你的</td><td class=\"de\">deiner</td><td class=\"de\">deine</td><td class=\"de\">deines / deins</td><td class=\"de\">deine</td></tr>\n<tr><td>他的/她的</td><td class=\"de\">seiner / ihrer</td><td class=\"de\">seine / ihre</td><td class=\"de\">seines / ihres</td><td class=\"de\">seine / ihre</td></tr>\n</table></div>\n<ul>\n<li><span class=\"de\">Ist das dein Stift? — Ja, das ist <b>meiner</b>.</span></li>\n<li><span class=\"de\">Diese Tasche ist <b>meine</b>.</span></li>\n<li><span class=\"de\">Unser Auto ist kaputt. Kannst du <b>deins</b> leihen?</span></li>\n</ul>\n<p>口语里中性常用 <b>meins / deins / seins</b>（= meines / deines / seines）。</p>"
+  }
+ ],
+ "questions": [
+  {
+   "lvl": "A1",
+   "t": "国家与语言",
+   "kind": "cloze",
+   "s": "Ich fahre im Sommer nach ___.",
+   "a": [
+    "Deutschland"
+   ],
+   "why": "Deutschland 是中性国家名，不加冠词，方向用 nach。"
+  },
+  {
+   "lvl": "A1",
+   "t": "国家与语言",
+   "kind": "cloze",
+   "s": "Sie wohnt in ___ Schweiz.",
+   "a": [
+    "der"
+   ],
+   "why": "die Schweiz 带冠词，表示位置用第三格：in der Schweiz。"
+  },
+  {
+   "lvl": "A1",
+   "t": "国家与语言",
+   "kind": "choice",
+   "s": "Ich lerne ___ .",
+   "opts": [
+    "Deutsch",
+    "das Deutsch",
+    "die Deutsch",
+    "ein Deutsch"
+   ],
+   "a": 0,
+   "why": "语言名通常不加冠词：Ich lerne Deutsch。"
+  },
+  {
+   "lvl": "A1",
+   "t": "国家与语言",
+   "kind": "cloze",
+   "s": "Er kommt aus ___ Türkei.",
+   "a": [
+    "der"
+   ],
+   "why": "aus 支配第三格，die Türkei → aus der Türkei。"
+  },
+  {
+   "lvl": "A1",
+   "t": "es gibt + 四格",
+   "kind": "cloze",
+   "s": "In der Stadt ___ es viele Cafés.",
+   "a": [
+    "gibt"
+   ],
+   "why": "es gibt 固定搭配，第三人称单数。"
+  },
+  {
+   "lvl": "A1",
+   "t": "es gibt + 四格",
+   "kind": "choice",
+   "s": "Es gibt hier ___ Supermarkt.",
+   "a": 0,
+   "opts": [
+    "einen",
+    "ein",
+    "eine",
+    "einem"
+   ],
+   "why": "es gibt 后接第四格，der Supermarkt → einen Supermarkt。"
+  },
+  {
+   "lvl": "A1",
+   "t": "es gibt + 四格",
+   "kind": "judge",
+   "s": "Es gibt ein Problem.",
+   "ok": true,
+   "why": "das Problem 中性，第四格与第一格同形，ein Problem 正确。"
+  },
+  {
+   "lvl": "A1",
+   "t": "es gibt + 四格",
+   "kind": "cloze",
+   "s": "___ es hier einen Bahnhof?",
+   "a": [
+    "Gibt",
+    "gibt"
+   ],
+   "why": "疑问句动词第一位：Gibt es …?"
+  },
+  {
+   "lvl": "A1",
+   "t": "数字与钟点",
+   "kind": "choice",
+   "s": "Der Kurs beginnt ___ 9 Uhr.",
+   "a": 0,
+   "opts": [
+    "um",
+    "am",
+    "in",
+    "auf"
+   ],
+   "why": "钟点前用 um。"
+  },
+  {
+   "lvl": "A1",
+   "t": "数字与钟点",
+   "kind": "cloze",
+   "s": "Es ist halb ___.（2:30）",
+   "a": [
+    "drei"
+   ],
+   "why": "halb drei 指“三点的一半”，即 2:30。"
+  },
+  {
+   "lvl": "A1",
+   "t": "数字与钟点",
+   "kind": "choice",
+   "s": "15:45 读作 ___",
+   "a": 0,
+   "opts": [
+    "Viertel vor vier",
+    "Viertel nach drei",
+    "halb vier",
+    "Viertel nach vier"
+   ],
+   "why": "15:45 距离 16:00 还有一刻钟：Viertel vor vier。"
+  },
+  {
+   "lvl": "A1",
+   "t": "形容词作表语",
+   "kind": "judge",
+   "s": "Das Haus ist groß.",
+   "ok": true,
+   "why": "作表语时形容词不加词尾。"
+  },
+  {
+   "lvl": "A1",
+   "t": "形容词作表语",
+   "kind": "choice",
+   "s": "Die Suppe schmeckt ___ .",
+   "a": 0,
+   "opts": [
+    "gut",
+    "gute",
+    "guter",
+    "gutes"
+   ],
+   "why": "schmecken 后的形容词是表语，用原形。"
+  },
+  {
+   "lvl": "A1",
+   "t": "形容词作表语",
+   "kind": "cloze",
+   "s": "Der Film war sehr ___ .（langweilig）",
+   "a": [
+    "langweilig"
+   ],
+   "why": "sein + 表语，形容词不变词尾。"
+  },
+  {
+   "lvl": "A1",
+   "t": "天气表达",
+   "kind": "cloze",
+   "s": "Wie ist ___ Wetter heute?",
+   "a": [
+    "das"
+   ],
+   "why": "das Wetter 中性第一格，定冠词 das。"
+  },
+  {
+   "lvl": "A1",
+   "t": "天气表达",
+   "kind": "choice",
+   "s": "Es ___ stark.",
+   "a": 0,
+   "opts": [
+    "regnet",
+    "regnen",
+    "regne",
+    "geregnet"
+   ],
+   "why": "es 作形式主语，动词第三人称单数：es regnet。"
+  },
+  {
+   "lvl": "A1",
+   "t": "天气表达",
+   "kind": "cloze",
+   "s": "Es gibt heute ein ___.",
+   "a": [
+    "Gewitter"
+   ],
+   "why": "es gibt + 第四格；das Gewitter 中性，第四格同形。"
+  },
+  {
+   "lvl": "A2",
+   "t": "频率副词",
+   "kind": "choice",
+   "s": "Ich trinke ___ Kaffee, aber nie Tee.",
+   "a": 0,
+   "opts": [
+    "oft",
+    "nie",
+    "selten",
+    "niemals"
+   ],
+   "why": "后半句说“从不喝茶”，前半句应是与 nie 相对的 oft。"
+  },
+  {
+   "lvl": "A2",
+   "t": "频率副词",
+   "kind": "cloze",
+   "s": "Er kommt ___ zu spät.（从不）",
+   "a": [
+    "nie",
+    "niemals",
+    "nimmer"
+   ],
+   "why": "“从不”用 nie / niemals。"
+  },
+  {
+   "lvl": "A2",
+   "t": "频率副词",
+   "kind": "judge",
+   "s": "Manchmal ich gehe ins Kino.",
+   "ok": false,
+   "fix": "Manchmal gehe ich ins Kino.",
+   "why": "频率副词放句首时，动词必须占第二位，主语后置。"
+  },
+  {
+   "lvl": "B1",
+   "t": "让步从句",
+   "kind": "cloze",
+   "s": "___ es regnete, gingen wir spazieren.",
+   "a": [
+    "Obwohl",
+    "obwohl"
+   ],
+   "why": "让步从句用 obwohl 引导，动词放句末。"
+  },
+  {
+   "lvl": "B1",
+   "t": "让步从句",
+   "kind": "judge",
+   "s": "Obwohl es regnete, trotzdem gingen wir spazieren.",
+   "ok": false,
+   "fix": "Obwohl es regnete, gingen wir spazieren.",
+   "why": "obwohl 与 trotzdem 不能同时用在主从复合句里。"
+  },
+  {
+   "lvl": "B1",
+   "t": "让步从句",
+   "kind": "cloze",
+   "s": "___ des Regens gingen wir spazieren.",
+   "a": [
+    "Trotz",
+    "trotz"
+   ],
+   "why": "trotz 是介词，支配第二格，后接名词短语。"
+  },
+  {
+   "lvl": "A2",
+   "t": "感官动词",
+   "kind": "cloze",
+   "s": "Ich höre die Kinder im Garten ___.",
+   "a": [
+    "singen"
+   ],
+   "why": "hören + 宾语 + 不定式，不定式放句末。"
+  },
+  {
+   "lvl": "A2",
+   "t": "感官动词",
+   "kind": "choice",
+   "s": "Ich sehe ihn ___ .",
+   "a": 0,
+   "opts": [
+    "kommen",
+    "kommt",
+    "komme",
+    "gekommen"
+   ],
+   "why": "sehen + 第四格宾语 + 不定式 kommen。"
+  },
+  {
+   "lvl": "A2",
+   "t": "感官动词",
+   "kind": "cloze",
+   "s": "Ich lasse mein Fahrrad ___.",
+   "a": [
+    "reparieren"
+   ],
+   "why": "lassen + 不定式表示“让人做某事”。"
+  },
+  {
+   "lvl": "A2",
+   "t": "过去时",
+   "kind": "cloze",
+   "s": "Gestern ___ ich ins Kino.（gehen）",
+   "a": [
+    "ging"
+   ],
+   "why": "gehen 的过去时：ich ging。"
+  },
+  {
+   "lvl": "A2",
+   "t": "过去时",
+   "kind": "cloze",
+   "s": "Wir ___ keine Zeit.（haben）",
+   "a": [
+    "hatten"
+   ],
+   "why": "haben 的过去时：wir hatten。"
+  },
+  {
+   "lvl": "A2",
+   "t": "过去时",
+   "kind": "choice",
+   "s": "Er ___ das Buch und legte es weg.",
+   "a": 0,
+   "opts": [
+    "las",
+    "liest",
+    "gelesen",
+    "lesen"
+   ],
+   "why": "lesen 的过去时第三人称单数：las。"
+  },
+  {
+   "lvl": "A1",
+   "t": "第四格",
+   "kind": "choice",
+   "s": "Ich sehe ___ Mann.",
+   "a": 0,
+   "opts": [
+    "den",
+    "dem",
+    "der",
+    "das"
+   ],
+   "why": "sehen 支配第四格，阳性定冠词第四格是 den。"
+  },
+  {
+   "lvl": "A1",
+   "t": "第四格",
+   "kind": "cloze",
+   "s": "Wir kaufen ___ Tisch.（der）",
+   "a": [
+    "einen"
+   ],
+   "why": "不定冠词阳性第四格：einen。"
+  },
+  {
+   "lvl": "A1",
+   "t": "第四格",
+   "kind": "choice",
+   "s": "Sie hat ___ Katze.",
+   "a": 0,
+   "opts": [
+    "eine",
+    "einen",
+    "einem",
+    "einer"
+   ],
+   "why": "die Katze 阴性，第四格与第一格同形：eine。"
+  },
+  {
+   "lvl": "B1",
+   "t": "第二格",
+   "kind": "cloze",
+   "s": "Das ist das Auto ___ Nachbarn.（der）",
+   "a": [
+    "des"
+   ],
+   "why": "阳性名词第二格定冠词：des（des Nachbarn）。"
+  },
+  {
+   "lvl": "B1",
+   "t": "第二格",
+   "kind": "choice",
+   "s": "Wegen ___ Wetters bleiben wir zu Hause.",
+   "a": 0,
+   "opts": [
+    "des schlechten",
+    "der schlechte",
+    "dem schlechten",
+    "das schlechte"
+   ],
+   "why": "wegen 支配第二格；das Wetter → des schlechten Wetters。"
+  },
+  {
+   "lvl": "B1",
+   "t": "第二格",
+   "kind": "cloze",
+   "s": "Die Farbe ___ Wand gefällt mir.（die）",
+   "a": [
+    "der"
+   ],
+   "why": "阴性名词第二格定冠词：der。"
+  },
+  {
+   "lvl": "B1",
+   "t": "名词化",
+   "kind": "cloze",
+   "s": "Nach dem ___ des Zuges gingen alle nach Hause.（ankommen）",
+   "a": [
+    "Ankommen"
+   ],
+   "why": "动词不定式大写可作中性名词：das Ankommen。"
+  },
+  {
+   "lvl": "B1",
+   "t": "名词化",
+   "kind": "choice",
+   "s": "Die ___ der Ergebnisse dauerte drei Wochen.",
+   "a": 0,
+   "opts": [
+    "Auswertung",
+    "auswerten",
+    "ausgewertet",
+    "auswertend"
+   ],
+   "why": "动词 auswerten 加 -ung 变成阴性名词 die Auswertung。"
+  },
+  {
+   "lvl": "B1",
+   "t": "名词化",
+   "kind": "cloze",
+   "s": "Beim ___ benutzt sie immer einen Stift.（lesen）",
+   "a": [
+    "Lesen"
+   ],
+   "why": "beim = bei + dem，后面接名词化的动词 das Lesen。"
+  },
+  {
+   "lvl": "B2",
+   "t": "图表描述",
+   "kind": "choice",
+   "s": "Die Grafik zeigt die Entwicklung der Preise ___ 2010 bis 2020.",
+   "a": 0,
+   "opts": [
+    "von",
+    "aus",
+    "ab",
+    "seit"
+   ],
+   "why": "表示时间区间用 von … bis …。"
+  },
+  {
+   "lvl": "B2",
+   "t": "图表描述",
+   "kind": "cloze",
+   "s": "Die Zahl der Studierenden ist um 20 Prozent ___.（steigen）",
+   "a": [
+    "gestiegen"
+   ],
+   "why": "完成时：ist + 过去分词 gestiegen。"
+  },
+  {
+   "lvl": "B2",
+   "t": "图表描述",
+   "kind": "choice",
+   "s": "Im Vergleich ___ Vorjahr ist der Umsatz gesunken.",
+   "a": 0,
+   "opts": [
+    "zum",
+    "mit dem",
+    "als",
+    "von"
+   ],
+   "why": "固定搭配 im Vergleich zu + 第三格：im Vergleich zum Vorjahr。"
+  },
+  {
+   "lvl": "B2",
+   "t": "论证结构",
+   "kind": "choice",
+   "s": "Es spricht vieles ___ , dass die Regelung sinnvoll ist.",
+   "a": 0,
+   "opts": [
+    "dafür",
+    "darum",
+    "damit",
+    "dagegen"
+   ],
+   "why": "es spricht vieles dafür, dass … 是议论文常用句型。"
+  },
+  {
+   "lvl": "B2",
+   "t": "论证结构",
+   "kind": "cloze",
+   "s": "Zunächst ist festzuhalten, ___ die Zahl der Zuwanderer gestiegen ist.",
+   "a": [
+    "dass"
+   ],
+   "why": "festhalten, dass … 引出事实陈述，用 dass 从句。"
+  },
+  {
+   "lvl": "B2",
+   "t": "逻辑连接",
+   "kind": "choice",
+   "s": "Er war krank, ___ kam er zur Arbeit.",
+   "a": 0,
+   "opts": [
+    "trotzdem",
+    "deshalb",
+    "weil",
+    "damit"
+   ],
+   "why": "前后是让步关系：病了，但还是来了 → trotzdem。"
+  },
+  {
+   "lvl": "B2",
+   "t": "逻辑连接",
+   "kind": "cloze",
+   "s": "Sie lernt jeden Tag, ___ sie die Prüfung besteht.",
+   "a": [
+    "damit"
+   ],
+   "why": "目的从句用 damit。"
+  },
+  {
+   "lvl": "B2",
+   "t": "逻辑连接",
+   "kind": "choice",
+   "s": "___ es regnete, gingen wir spazieren.",
+   "a": 0,
+   "opts": [
+    "Obwohl",
+    "Weil",
+    "Damit",
+    "Sobald"
+   ],
+   "why": "让步：虽然下雨，我们还是去散步 → Obwohl。"
+  },
+  {
+   "lvl": "A1",
+   "t": "物主冠词",
+   "kind": "cloze",
+   "s": "Das ist ___ Bruder.（ich）",
+   "a": [
+    "mein"
+   ],
+   "why": "der Bruder 阳性第一格，物主冠词用 mein。"
+  },
+  {
+   "lvl": "A1",
+   "t": "物主冠词",
+   "kind": "choice",
+   "s": "Wie heißt ___ Frau?",
+   "a": 0,
+   "opts": [
+    "Ihre",
+    "Ihr",
+    "Ihren",
+    "Ihrem"
+   ],
+   "why": "die Frau 阴性第一格，尊称物主冠词 Ihre。"
+  },
+  {
+   "lvl": "A1",
+   "t": "物主冠词",
+   "kind": "cloze",
+   "s": "Wir besuchen ___ Eltern.（wir）",
+   "a": [
+    "unsere"
+   ],
+   "why": "复数第四格，物主冠词 unsere。"
+  },
+  {
+   "lvl": "A2",
+   "t": "时间状语",
+   "kind": "choice",
+   "s": "___ Montag habe ich frei.",
+   "a": 0,
+   "opts": [
+    "Am",
+    "Im",
+    "Um",
+    "An"
+   ],
+   "why": "星期前用 am：am Montag。"
+  },
+  {
+   "lvl": "A2",
+   "t": "时间状语",
+   "kind": "cloze",
+   "s": "Ich bin ___ 8 Uhr im Büro.",
+   "a": [
+    "um"
+   ],
+   "why": "钟点前用 um。"
+  },
+  {
+   "lvl": "A2",
+   "t": "时间状语",
+   "kind": "choice",
+   "s": "___ Wochenende fahren wir weg.",
+   "a": 0,
+   "opts": [
+    "Am",
+    "Im",
+    "Um",
+    "Zu"
+   ],
+   "why": "das Wochenende → am Wochenende。"
+  },
+  {
+   "lvl": "A1",
+   "t": "名词性别与复数",
+   "kind": "choice",
+   "s": "___ Buch liegt auf dem Tisch.",
+   "a": 0,
+   "opts": [
+    "Das",
+    "Der",
+    "Die",
+    "Den"
+   ],
+   "why": "das Buch 是中性名词。"
+  },
+  {
+   "lvl": "A1",
+   "t": "名词性别与复数",
+   "kind": "cloze",
+   "s": "Die ___ spielen im Garten.（Kind）",
+   "a": [
+    "Kinder"
+   ],
+   "why": "das Kind 的复数是 die Kinder。"
+  },
+  {
+   "lvl": "A1",
+   "t": "名词性别与复数",
+   "kind": "choice",
+   "s": "___ Wohnung ist klein.",
+   "a": 0,
+   "opts": [
+    "Die",
+    "Der",
+    "Das",
+    "Den"
+   ],
+   "why": "die Wohnung 是阴性名词。"
+  },
+  {
+   "lvl": "A1",
+   "t": "一般疑问句",
+   "kind": "choice",
+   "s": "___ du Deutsch?",
+   "a": 0,
+   "opts": [
+    "Sprichst",
+    "Sprechst",
+    "Spricht",
+    "Sprechen"
+   ],
+   "why": "sprechen 在 du 后变音：du sprichst。"
+  },
+  {
+   "lvl": "A1",
+   "t": "一般疑问句",
+   "kind": "judge",
+   "s": "Kommst du aus China?",
+   "ok": true,
+   "why": "一般疑问句把变位动词放在第一位。"
+  },
+  {
+   "lvl": "A1",
+   "t": "定冠词",
+   "kind": "choice",
+   "s": "___ Mann liest Zeitung.",
+   "a": 0,
+   "opts": [
+    "Der",
+    "Die",
+    "Das",
+    "Den"
+   ],
+   "why": "der Mann 阳性第一格。"
+  },
+  {
+   "lvl": "A1",
+   "t": "定冠词",
+   "kind": "cloze",
+   "s": "Ich gehe zu ___ Arzt.（der）",
+   "a": [
+    "dem"
+   ],
+   "why": "zu 支配第三格：zu dem Arzt（zum Arzt）。"
+  },
+  {
+   "lvl": "A1",
+   "t": "定冠词",
+   "kind": "choice",
+   "s": "___ Kinder spielen draußen.",
+   "a": 0,
+   "opts": [
+    "Die",
+    "Der",
+    "Das",
+    "Den"
+   ],
+   "why": "复数第一格定冠词 die。"
+  },
+  {
+   "lvl": "A1",
+   "t": "情态动词",
+   "kind": "cloze",
+   "s": "Ich ___ heute arbeiten.（müssen）",
+   "a": [
+    "muss"
+   ],
+   "why": "müssen 第一人称单数：ich muss。"
+  },
+  {
+   "lvl": "A1",
+   "t": "情态动词",
+   "kind": "choice",
+   "s": "Du ___ hier nicht rauchen.",
+   "a": 0,
+   "opts": [
+    "darfst",
+    "darf",
+    "dürfen",
+    "dürft"
+   ],
+   "why": "dürfen 第二人称单数：du darfst。"
+  },
+  {
+   "lvl": "A1",
+   "t": "情态动词",
+   "kind": "cloze",
+   "s": "Wir ___ nach Berlin fahren.（wollen）",
+   "a": [
+    "wollen"
+   ],
+   "why": "wollen 第一/三人称复数与原形同形：wir wollen。"
+  },
+  {
+   "lvl": "B2",
+   "t": "学术句型",
+   "kind": "choice",
+   "s": "Die Ergebnisse ___ darauf hin, dass die Maßnahme wirkt.",
+   "a": 0,
+   "opts": [
+    "deuten",
+    "deutet",
+    "deuten an",
+    "zeigt"
+   ],
+   "why": "die Ergebnisse 是复数，deuten auf + 四格：deuten darauf hin。"
+  },
+  {
+   "lvl": "B2",
+   "t": "学术句型",
+   "kind": "cloze",
+   "s": "Es ist davon ___, dass die Preise weiter steigen.（ausgehen）",
+   "a": [
+    "auszugehen"
+   ],
+   "why": "es ist davon auszugehen, dass … 中 zu + 不定式，可分动词连写。"
+  },
+  {
+   "lvl": "A1",
+   "t": "人称代词全表与格的使用",
+   "kind": "choice",
+   "s": "___ hilft mir immer.",
+   "a": 0,
+   "opts": [
+    "Er",
+    "Ihn",
+    "Ihm",
+    "Sein"
+   ],
+   "why": "主语用第一格：Er hilft mir。"
+  },
+  {
+   "lvl": "A1",
+   "t": "人称代词全表与格的使用",
+   "kind": "cloze",
+   "s": "Ich sehe ___ jeden Tag.（er）",
+   "a": [
+    "ihn"
+   ],
+   "why": "sehen 支配第四格，er 的第四格是 ihn。"
+  },
+  {
+   "lvl": "A1",
+   "t": "人称代词全表与格的使用",
+   "kind": "cloze",
+   "s": "Das Buch gehört ___.（ich）",
+   "a": [
+    "mir"
+   ],
+   "why": "gehören 支配第三格，ich 的第三格是 mir。"
+  },
+  {
+   "lvl": "A1",
+   "t": "人称代词全表与格的使用",
+   "kind": "choice",
+   "s": "___ gefällt die Wohnung.",
+   "a": 0,
+   "opts": [
+    "Mir",
+    "Mich",
+    "Ich",
+    "Mein"
+   ],
+   "why": "gefallen 的主语是物，人是第三格：Mir gefällt die Wohnung。"
+  },
+  {
+   "lvl": "B2",
+   "t": "情态动词的主观用法",
+   "kind": "choice",
+   "s": "Er ___ krank sein, er sieht blass aus.",
+   "a": 0,
+   "opts": [
+    "muss",
+    "kann",
+    "darf",
+    "will"
+   ],
+   "why": "muss 表示很高的推测：“他一定是病了”。"
+  },
+  {
+   "lvl": "B2",
+   "t": "情态动词的主观用法",
+   "kind": "choice",
+   "s": "Das ___ ja nicht stimmen!",
+   "a": 0,
+   "opts": [
+    "kann",
+    "muss",
+    "soll",
+    "will"
+   ],
+   "why": "kann nicht 表示“不可能”，是主观否定的推测。"
+  },
+  {
+   "lvl": "B2",
+   "t": "情态动词的主观用法",
+   "kind": "cloze",
+   "s": "Sie ___ uns damals geholfen haben, aber ich erinnere mich nicht mehr.（sollen）",
+   "a": [
+    "soll",
+    "sollen"
+   ],
+   "why": "sollen 可表示“据说”，转述他人说法。"
+  },
+  {
+   "lvl": "B1",
+   "t": "否定系统：nicht、kein 与否定词",
+   "kind": "choice",
+   "s": "Ich habe ___ Zeit, ich bin sehr beschäftigt.",
+   "a": 0,
+   "opts": [
+    "keine",
+    "nicht",
+    "kein",
+    "nicht eine"
+   ],
+   "why": "名词前用 kein-；die Zeit → keine Zeit。"
+  },
+  {
+   "lvl": "B1",
+   "t": "否定系统：nicht、kein 与否定词",
+   "kind": "cloze",
+   "s": "Er kommt heute ___.（否定）",
+   "a": [
+    "nicht"
+   ],
+   "why": "否定动词、形容词或整句用 nicht。"
+  },
+  {
+   "lvl": "A1",
+   "t": "序数词与日期",
+   "kind": "cloze",
+   "s": "Heute ist der ___ (3.) Mai.",
+   "a": [
+    "dritte"
+   ],
+   "why": "序数词 3 = dritte，前面用定冠词 der。"
+  },
+  {
+   "lvl": "A1",
+   "t": "序数词与日期",
+   "kind": "cloze",
+   "s": "Ich wohne im ___ Stock (4.).",
+   "a": [
+    "vierten"
+   ],
+   "why": "im = in dem（第三格），形容词词尾 -en：im vierten Stock。"
+  },
+  {
+   "lvl": "A1",
+   "t": "序数词与日期",
+   "kind": "choice",
+   "s": "Am ___ Mai ist Feiertag.",
+   "opts": [
+    "ersten",
+    "erste",
+    "erstes",
+    "erster"
+   ],
+   "a": 0,
+   "why": "am = an dem，第三格词尾 -en：am ersten Mai。"
+  },
+  {
+   "lvl": "A2",
+   "t": "并列连词 und / aber / oder / denn / sondern",
+   "kind": "cloze",
+   "s": "Ich möchte Tee, ___ ich trinke lieber Kaffee.",
+   "a": [
+    "aber"
+   ],
+   "why": "转折用 aber，后接正常语序。"
+  },
+  {
+   "lvl": "A2",
+   "t": "并列连词 und / aber / oder / denn / sondern",
+   "kind": "cloze",
+   "s": "Er kommt nicht, ___ er ist krank.",
+   "a": [
+    "denn"
+   ],
+   "why": "denn 表原因，后面主语 + 动词正常语序。"
+  },
+  {
+   "lvl": "A2",
+   "t": "并列连词 und / aber / oder / denn / sondern",
+   "kind": "cloze",
+   "s": "Das ist nicht mein Buch, ___ dein Buch.",
+   "a": [
+    "sondern"
+   ],
+   "why": "nicht … sondern … 表示“不是……而是……”。"
+  },
+  {
+   "lvl": "B1",
+   "t": "时间从句：als / wenn / seit / während / bis",
+   "kind": "cloze",
+   "s": "___ ich ein Kind war, wohnten wir in Berlin.",
+   "a": [
+    "Als"
+   ],
+   "why": "过去一次性的事件用 als。"
+  },
+  {
+   "lvl": "B1",
+   "t": "时间从句：als / wenn / seit / während / bis",
+   "kind": "cloze",
+   "s": "___ ich Zeit habe, rufe ich dich an.",
+   "a": [
+    "Wenn"
+   ],
+   "why": "现在/将来的条件或时间用 wenn。"
+  },
+  {
+   "lvl": "B1",
+   "t": "时间从句：als / wenn / seit / während / bis",
+   "kind": "cloze",
+   "s": "___ wir uns kennengelernt haben, sind wir Freunde.",
+   "a": [
+    "Seitdem"
+   ],
+   "why": "seitdem = 自从，从句动词句末。"
+  },
+  {
+   "lvl": "A2",
+   "t": "比较从句 als / wie",
+   "kind": "cloze",
+   "s": "Er ist zwei Jahre älter ___ ich.",
+   "a": [
+    "als"
+   ],
+   "why": "不同用比较级 + als。"
+  },
+  {
+   "lvl": "A2",
+   "t": "比较从句 als / wie",
+   "kind": "cloze",
+   "s": "Sie ist genauso groß ___ ich.",
+   "a": [
+    "wie"
+   ],
+   "why": "相同用 genauso … wie。"
+  },
+  {
+   "lvl": "A2",
+   "t": "比较从句 als / wie",
+   "kind": "choice",
+   "s": "Das Wetter ist heute besser ___ gestern.",
+   "opts": [
+    "als",
+    "wie",
+    "so",
+    "dass"
+   ],
+   "a": 0,
+   "why": "比较级 + als。"
+  },
+  {
+   "lvl": "A2",
+   "t": "指示代词 dieser / jener / der",
+   "kind": "cloze",
+   "s": "___ Buch hier gehört mir.",
+   "a": [
+    "Dieses"
+   ],
+   "why": "Buch 是中性，第一格用 dieses。"
+  },
+  {
+   "lvl": "A2",
+   "t": "指示代词 dieser / jener / der",
+   "kind": "choice",
+   "s": "___ Frau dort ist meine Lehrerin.",
+   "opts": [
+    "Diese",
+    "Dieser",
+    "Dieses",
+    "Diesen"
+   ],
+   "a": 0,
+   "why": "Frau 是阴性，第一格 diese。"
+  },
+  {
+   "lvl": "A2",
+   "t": "指示代词 dieser / jener / der",
+   "kind": "cloze",
+   "s": "Mit ___ Bus fahre ich zur Arbeit.",
+   "a": [
+    "diesem"
+   ],
+   "why": "mit 支配第三格，阳性 diesem。"
+  },
+  {
+   "lvl": "A2",
+   "t": "不定代词 man / jemand / etwas",
+   "kind": "cloze",
+   "s": "___ spricht hier Deutsch.",
+   "a": [
+    "Man"
+   ],
+   "why": "man 作主语，动词第三人称单数。"
+  },
+  {
+   "lvl": "A2",
+   "t": "不定代词 man / jemand / etwas",
+   "kind": "cloze",
+   "s": "Ich habe ___ Wichtiges zu sagen.",
+   "a": [
+    "etwas"
+   ],
+   "why": "etwas + 形容词 -es：etwas Wichtiges。"
+  },
+  {
+   "lvl": "A2",
+   "t": "不定代词 man / jemand / etwas",
+   "kind": "choice",
+   "s": "___ ist niemand zu Hause.",
+   "opts": [
+    "Niemand",
+    "Jemand",
+    "Man",
+    "Etwas"
+   ],
+   "a": 0,
+   "why": "否定“没人”用 niemand。"
+  },
+  {
+   "lvl": "B1",
+   "t": "形容词名词化",
+   "kind": "cloze",
+   "s": "Die ___ brauchen Hilfe.",
+   "a": [
+    "Alten"
+   ],
+   "why": "die Alten = 老人们，形容词名词化按形容词变格。"
+  },
+  {
+   "lvl": "B1",
+   "t": "形容词名词化",
+   "kind": "choice",
+   "s": "Ich möchte etwas ___ trinken.",
+   "opts": [
+    "Kaltes",
+    "kalte",
+    "kalt",
+    "Kalte"
+   ],
+   "a": 0,
+   "why": "etwas + 形容词中性 -es：etwas Kaltes。"
+  },
+  {
+   "lvl": "B1",
+   "t": "形容词名词化",
+   "kind": "cloze",
+   "s": "Er ist ___. (deutsch)",
+   "a": [
+    "Deutscher"
+   ],
+   "why": "指人的形容词名词化：ein Deutscher / er ist Deutscher。"
+  },
+  {
+   "lvl": "B1",
+   "t": "过去完成时（Plusquamperfekt）",
+   "kind": "cloze",
+   "s": "Nachdem ich gegessen ___, ging ich schlafen.",
+   "a": [
+    "hatte"
+   ],
+   "why": "过去完成时 hatte + 过去分词。"
+  },
+  {
+   "lvl": "B1",
+   "t": "过去完成时（Plusquamperfekt）",
+   "kind": "cloze",
+   "s": "Als wir ankamen, ___ der Zug schon abgefahren.",
+   "a": [
+    "war"
+   ],
+   "why": "abfahren 用 sein：war … abgefahren。"
+  },
+  {
+   "lvl": "B1",
+   "t": "过去完成时（Plusquamperfekt）",
+   "kind": "choice",
+   "s": "Sie ___ ihre Hausaufgaben gemacht, bevor sie ausging.",
+   "opts": [
+    "hatte",
+    "hat",
+    "war",
+    "ist"
+   ],
+   "a": 0,
+   "why": "过去的过去用 hatte + 分词。"
+  },
+  {
+   "lvl": "B1",
+   "t": "情态动词的完成时",
+   "kind": "cloze",
+   "s": "Ich habe gestern nicht kommen ___. (müssen)",
+   "a": [
+    "müssen"
+   ],
+   "why": "情态动词完成时用替代不定式：haben + 不定式 + 情态动词原形。"
+  },
+  {
+   "lvl": "B1",
+   "t": "情态动词的完成时",
+   "kind": "cloze",
+   "s": "Er muss krank ___ sein. (gewesen)",
+   "a": [
+    "gewesen"
+   ],
+   "why": "表推测的完成时：muss … gewesen sein。"
+  },
+  {
+   "lvl": "B1",
+   "t": "情态动词的完成时",
+   "kind": "choice",
+   "s": "Sie hat den Brief schreiben ___.",
+   "opts": [
+    "müssen",
+    "muss",
+    "musste",
+    "müssen hat"
+   ],
+   "a": 0,
+   "why": "Ersatzinfinitiv：schreiben müssen。"
+  },
+  {
+   "lvl": "B2",
+   "t": "分词作状语（Partizip I / II）",
+   "kind": "cloze",
+   "s": "___ (lächeln) sagte sie Guten Morgen.",
+   "a": [
+    "Lächelnd"
+   ],
+   "why": "Partizip I：lächelnd 表同时、主动。"
+  },
+  {
+   "lvl": "B2",
+   "t": "分词作状语（Partizip I / II）",
+   "kind": "choice",
+   "s": "___ von den Eltern unterstützt, konnte er studieren.",
+   "opts": [
+    "Unterstützt",
+    "Unterstützend",
+    "Unterstützen",
+    "Unterstütztem"
+   ],
+   "a": 0,
+   "why": "Partizip II 表被动：von den Eltern unterstützt。"
+  },
+  {
+   "lvl": "B2",
+   "t": "分词作状语（Partizip I / II）",
+   "kind": "cloze",
+   "s": "___ (aus dem Fenster schauen) beobachtete sie die Straße.",
+   "a": [
+    "Aus dem Fenster schauend"
+   ],
+   "why": "Partizip I 带状语：aus dem Fenster schauend。"
+  },
+  {
+   "lvl": "B1",
+   "t": "条件句 falls / sonst",
+   "kind": "cloze",
+   "s": "___ es morgen regnet, bleiben wir zu Hause.",
+   "a": [
+    "Falls"
+   ],
+   "why": "falls = wenn，引导条件从句。"
+  },
+  {
+   "lvl": "B1",
+   "t": "条件句 falls / sonst",
+   "kind": "cloze",
+   "s": "Beeil dich, ___ kommen wir zu spät.",
+   "a": [
+    "sonst"
+   ],
+   "why": "sonst = 否则。"
+  },
+  {
+   "lvl": "B1",
+   "t": "条件句 falls / sonst",
+   "kind": "choice",
+   "s": "Ich gehe mit, ___ ich Zeit habe.",
+   "opts": [
+    "falls",
+    "sonst",
+    "denn",
+    "aber"
+   ],
+   "a": 0,
+   "why": "falls 引导条件从句，动词句末。"
+  },
+  {
+   "lvl": "A2",
+   "t": "名词性物主代词 meiner / deiner …",
+   "kind": "cloze",
+   "s": "Ist das dein Stift? — Ja, das ist ___.",
+   "a": [
+    "meiner"
+   ],
+   "why": "der Stift 阳性，meiner。"
+  },
+  {
+   "lvl": "A2",
+   "t": "名词性物主代词 meiner / deiner …",
+   "kind": "choice",
+   "s": "Diese Tasche ist ___.",
+   "opts": [
+    "meine",
+    "mein",
+    "meiner",
+    "meins"
+   ],
+   "a": 0,
+   "why": "die Tasche 阴性，meine。"
+  },
+  {
+   "lvl": "A2",
+   "t": "名词性物主代词 meiner / deiner …",
+   "kind": "cloze",
+   "s": "Unser Auto ist kaputt. Kannst du ___ leihen? (dein)",
+   "a": [
+    "deins"
+   ],
+   "why": "das Auto 中性，口语用 deins。"
+  }
+ ]
+}

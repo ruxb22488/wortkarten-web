@@ -1,0 +1,441 @@
+[
+ {
+  "id": "greet", "lvl": "A1", "emoji": "👋", "zh": "问候与自我介绍", "de": "Begrüßung und Vorstellung",
+  "goal": "第一次见面：打招呼、说名字、问来自哪里、道别。",
+  "lines": [
+   ["Anna", "Hallo! Ich bin Anna. Wie heißt du?", "你好！我是安娜。你叫什么？"],
+   ["Ben", "Hi Anna, ich heiße Ben. Freut mich!", "嗨，安娜，我叫本。很高兴认识你！"],
+   ["Anna", "Woher kommst du?", "你从哪里来？"],
+   ["Ben", "Ich komme aus China. Und du?", "我来自中国。你呢？"],
+   ["Anna", "Ich komme aus Deutschland. Was machst du hier?", "我来自德国。你在这里做什么？"],
+   ["Ben", "Ich studiere Informatik.", "我学计算机。"],
+   ["Anna", "Interessant! Wie lange bleibst du?", "有意思！你要待多久？"],
+   ["Ben", "Zwei Jahre.", "两年。"],
+   ["Anna", "Dann sehen wir uns bestimmt wieder.", "那我们肯定会再见。"],
+   ["Ben", "Bis bald!", "回头见！"]
+  ],
+  "phr": [
+   ["Wie heißt du?", "你叫什么？"],
+   ["Ich heiße …", "我叫……"],
+   ["Woher kommst du?", "你从哪里来？"],
+   ["Freut mich!", "很高兴认识你！"],
+   ["Bis bald!", "回头见！"]
+  ],
+  "quiz": [
+   {"q": "对方问 „Wie heißt du?“，你想说“我叫本”，怎么回答？", "opts": ["Ich heiße Ben.", "Ich bin aus Ben.", "Wie geht es Ben?"], "a": 0, "why": "Wie heißt du? 问名字，回答用 Ich heiße … 或 Ich bin …。"},
+   {"q": "对方问 „Woher kommst du?“，你怎么回答？", "opts": ["Ich komme aus China.", "Ich gehe nach China.", "Ich bin in China."], "a": 0, "why": "Woher = 从哪里来，回答用 Ich komme aus + 国家。"},
+   {"q": "别人说 „Freut mich!“，意思是：", "opts": ["很高兴认识你！", "请再说一遍。", "祝你顺利！"], "a": 0, "why": "Freut mich = (I'm) pleased (to meet you)。"}
+  ]
+ },
+ {
+  "id": "cafe", "lvl": "A1", "emoji": "☕", "zh": "在咖啡馆点单", "de": "Im Café bestellen",
+  "goal": "点一杯咖啡和一块蛋糕，回答服务员的追问，最后付钱。",
+  "lines": [
+   ["Kellnerin", "Guten Tag! Was darf es sein?", "您好！您要点什么？"],
+   ["Gast", "Ich hätte gern einen Kaffee, bitte.", "我想要一杯咖啡，谢谢。"],
+   ["Kellnerin", "Mit Milch oder ohne?", "加牛奶还是不加？"],
+   ["Gast", "Mit Milch, bitte. Und ein Stück Kuchen.", "加牛奶。再来一块蛋糕。"],
+   ["Kellnerin", "Welchen Kuchen möchten Sie?", "您要哪种蛋糕？"],
+   ["Gast", "Den Apfelkuchen, bitte.", "苹果蛋糕，谢谢。"],
+   ["Kellnerin", "Sehr gern. Das macht 6,80 Euro.", "好的。一共 6.80 欧元。"],
+   ["Gast", "Hier bitte. Stimmt so.", "给您。不用找了。"],
+   ["Kellnerin", "Vielen Dank!", "谢谢！"]
+  ],
+  "phr": [
+   ["Was darf es sein?", "您要点什么？"],
+   ["Ich hätte gern einen Kaffee, bitte.", "我想要一杯咖啡，谢谢。"],
+   ["Mit Milch oder ohne?", "加牛奶还是不加？"],
+   ["Das macht 6,80 Euro.", "一共 6.80 欧元。"],
+   ["Stimmt so.", "不用找了（小费）。"]
+  ],
+  "quiz": [
+   {"q": "服务员问 „Was darf es sein?“，你想点一杯咖啡：", "opts": ["Ich hätte gern einen Kaffee, bitte.", "Ich bin ein Kaffee.", "Der Kaffee ist da."], "a": 0, "why": "Ich hätte gern … 是点单最常用的礼貌说法。"},
+   {"q": "你想说“不加牛奶，谢谢”：", "opts": ["Ohne Milch, bitte.", "Mit Milch, bitte.", "Kein Kaffee, bitte."], "a": 0, "why": "ohne = 不加；mit = 加。"},
+   {"q": "结账时把零钱留下当小费，可以说：", "opts": ["Stimmt so.", "Wie bitte?", "Guten Appetit!"], "a": 0, "why": "Stimmt so = 不用找了。"}
+  ]
+ },
+ {
+  "id": "restaurant", "lvl": "A1", "emoji": "🍽️", "zh": "在餐厅点餐与结账", "de": "Im Restaurant",
+  "goal": "没有预订也能入座，点饮料和菜，最后说清楚一起付还是分开付。",
+  "lines": [
+   ["Kellner", "Guten Abend! Haben Sie reserviert?", "晚上好！您预订了吗？"],
+   ["Gast", "Nein, wir brauchen einen Tisch für zwei.", "没有，我们要一张两人桌。"],
+   ["Kellner", "Moment, bitte … Ja, dort am Fenster.", "请稍等……有的，靠窗那边。"],
+   ["Gast", "Danke. Die Speisekarte, bitte.", "谢谢。请给我们菜单。"],
+   ["Kellner", "Was möchten Sie trinken?", "您想喝点什么？"],
+   ["Gast", "Zwei Mineralwasser, bitte. Und ich nehme die Tomatensuppe.", "两瓶矿泉水。我要番茄汤。"],
+   ["Kellner", "Und Sie?", "您呢？"],
+   ["Gast2", "Ich nehme das Schnitzel mit Kartoffeln.", "我要炸猪排配土豆。"],
+   ["Kellner", "Guten Appetit!", "祝您用餐愉快！"],
+   ["Gast", "Die Rechnung, bitte.", "请结账。"],
+   ["Kellner", "Zusammen oder getrennt?", "一起付还是分开付？"],
+   ["Gast", "Zusammen, bitte.", "一起付。"]
+  ],
+  "phr": [
+   ["Haben Sie reserviert?", "您预订了吗？"],
+   ["Die Speisekarte, bitte.", "请给菜单。"],
+   ["Ich nehme das Schnitzel mit Kartoffeln.", "我要炸猪排配土豆。"],
+   ["Zusammen oder getrennt?", "一起付还是分开付？"],
+   ["Die Rechnung, bitte.", "请结账。"]
+  ],
+  "quiz": [
+   {"q": "服务员问 „Haben Sie reserviert?“，你没有预订：", "opts": ["Nein, wir haben nicht reserviert.", "Nein, wir sind reserviert.", "Ja, bitte die Rechnung."], "a": 0, "why": "reservieren = 预订；没有就说 Nein, wir haben nicht reserviert."},
+   {"q": "你想说“我要炸猪排”：", "opts": ["Ich nehme das Schnitzel.", "Ich bin das Schnitzel.", "Das Schnitzel nimmt mich."], "a": 0, "why": "点菜常用 Ich nehme … / Ich möchte …。"},
+   {"q": "服务员问 „Zusammen oder getrennt?“，你要一起付：", "opts": ["Zusammen, bitte.", "Getrennt, bitte.", "Die Rechnung, bitte."], "a": 0, "why": "zusammen = 一起；getrennt = 分开。"}
+  ]
+ },
+ {
+  "id": "directions", "lvl": "A2", "emoji": "🧭", "zh": "问路", "de": "Nach dem Weg fragen",
+  "goal": "礼貌地开口问路，听懂直走、左转、多远这些说法。",
+  "lines": [
+   ["Tourist", "Entschuldigung! Wo ist der Bahnhof?", "打扰一下！火车站在哪里？"],
+   ["Passant", "Der Bahnhof? Gehen Sie geradeaus und dann links.", "火车站？直走，然后左转。"],
+   ["Tourist", "Ist es weit?", "远吗？"],
+   ["Passant", "Nein, nur fünf Minuten zu Fuß.", "不远，走路只要五分钟。"],
+   ["Tourist", "Gibt es hier eine U-Bahn-Station?", "这里有地铁站吗？"],
+   ["Passant", "Ja, die Station ist gleich da drüben.", "有，地铁站就在那边。"],
+   ["Tourist", "Vielen Dank!", "非常感谢！"],
+   ["Passant", "Gern geschehen!", "不客气！"]
+  ],
+  "phr": [
+   ["Entschuldigung, wo ist der Bahnhof?", "打扰一下，火车站在哪里？"],
+   ["Gehen Sie geradeaus und dann links.", "直走，然后左转。"],
+   ["Ist es weit?", "远吗？"],
+   ["Nur fünf Minuten zu Fuß.", "走路只要五分钟。"],
+   ["Gern geschehen!", "不客气！"]
+  ],
+  "quiz": [
+   {"q": "在街上礼貌地拦住陌生人问火车站：", "opts": ["Entschuldigung, wo ist der Bahnhof?", "Bahnhof! Schnell!", "Ist der Bahnhof weit?"], "a": 0, "why": "Entschuldigung 开头最礼貌；问地点用 Wo ist …?"},
+   {"q": "对方说 „Gehen Sie geradeaus und dann links.“，意思是：", "opts": ["直走，然后左转。", "左转，然后直走。", "往回走，然后右转。"], "a": 0, "why": "geradeaus = 直走；links = 左；rechts = 右。"},
+   {"q": "想问“远吗？”：", "opts": ["Ist es weit?", "Wie spät ist es?", "Wo ist es?"], "a": 0, "why": "weit = 远；Wie spät ist es? 是问几点。"}
+  ]
+ },
+ {
+  "id": "shopping", "lvl": "A2", "emoji": "🛍️", "zh": "购物与试穿", "de": "Einkaufen und Anprobieren",
+  "goal": "找尺码、试穿、换大一号、刷卡付款。",
+  "lines": [
+   ["Verkäuferin", "Guten Tag! Kann ich Ihnen helfen?", "您好！需要帮忙吗？"],
+   ["Kundin", "Ja, ich suche eine Jacke in Größe 38.", "是的，我在找 38 码的外套。"],
+   ["Verkäuferin", "Wie wäre es mit dieser hier?", "这件怎么样？"],
+   ["Kundin", "Die gefällt mir. Kann ich sie anprobieren?", "我喜欢。可以试穿吗？"],
+   ["Verkäuferin", "Natürlich, die Umkleidekabine ist dort hinten.", "当然，试衣间在后面。"],
+   ["Kundin", "Sie ist leider zu eng. Haben Sie eine Nummer größer?", "可惜太紧了。有大一号的吗？"],
+   ["Verkäuferin", "Ja, hier bitte.", "有，给您。"],
+   ["Kundin", "Danke, die nehme ich. Kann ich mit Karte zahlen?", "谢谢，我要这件。可以刷卡吗？"],
+   ["Verkäuferin", "Ja, gerne.", "可以。"]
+  ],
+  "phr": [
+   ["Kann ich Ihnen helfen?", "需要帮忙吗？"],
+   ["Ich suche eine Jacke in Größe 38.", "我在找 38 码的外套。"],
+   ["Kann ich sie anprobieren?", "我可以试穿吗？"],
+   ["Haben Sie eine Nummer größer?", "有大一号的吗？"],
+   ["Kann ich mit Karte zahlen?", "可以刷卡吗？"]
+  ],
+  "quiz": [
+   {"q": "你想试穿这件外套：", "opts": ["Kann ich sie anprobieren?", "Kann ich sie bezahlen?", "Kann ich sie anziehen?"], "a": 0, "why": "anprobieren = 试穿。"},
+   {"q": "衣服太大，你想问有没有小一号的：", "opts": ["Sie ist zu groß. Haben Sie eine Nummer kleiner?", "Sie ist zu klein. Haben Sie eine Nummer größer?", "Sie ist zu teuer. Haben Sie billiger?"], "a": 0, "why": "zu groß = 太大；Nummer kleiner = 小一号。"},
+   {"q": "你想刷卡付款：", "opts": ["Kann ich mit Karte zahlen?", "Kann ich mit Karte anprobieren?", "Ist die Karte groß?"], "a": 0, "why": "mit Karte zahlen = 刷卡付款。"}
+  ]
+ },
+ {
+  "id": "phone", "lvl": "A2", "emoji": "📞", "zh": "打电话预约", "de": "Einen Termin machen",
+  "goal": "电话里说清楚想预约、什么时候方便、留下姓名和电话。",
+  "lines": [
+   ["Praxis", "Guten Tag, Praxis Dr. Müller. Was kann ich für Sie tun?", "您好，米勒医生诊所。有什么可以帮您？"],
+   ["Patient", "Guten Tag. Ich möchte einen Termin machen.", "您好。我想约个时间。"],
+   ["Praxis", "Wann passt es Ihnen?", "您什么时候方便？"],
+   ["Patient", "Am besten am Montagvormittag.", "最好周一上午。"],
+   ["Praxis", "Montag um zehn Uhr?", "周一十点？"],
+   ["Patient", "Ja, das passt gut.", "可以，很合适。"],
+   ["Praxis", "Wie ist Ihr Name, bitte?", "请问您贵姓？"],
+   ["Patient", "Li Wei. Und meine Telefonnummer ist 0176 1234567.", "李伟。我的电话是 0176 1234567。"],
+   ["Praxis", "Danke. Bis Montag!", "谢谢。周一见！"]
+  ],
+  "phr": [
+   ["Ich möchte einen Termin machen.", "我想预约。"],
+   ["Wann passt es Ihnen?", "您什么时候方便？"],
+   ["Am besten am Montagvormittag.", "最好周一上午。"],
+   ["Das passt gut.", "很合适。"],
+   ["Wie ist Ihr Name, bitte?", "请问您贵姓？"]
+  ],
+  "quiz": [
+   {"q": "打电话到诊所，你想预约：", "opts": ["Ich möchte einen Termin machen.", "Ich möchte einen Termin bezahlen.", "Ich habe einen Termin gemacht."], "a": 0, "why": "einen Termin machen = 约一个时间。"},
+   {"q": "对方问 „Wann passt es Ihnen?“，你说周一上午最好：", "opts": ["Am besten am Montagvormittag.", "Am besten am Montagabend.", "Seit Montagvormittag."], "a": 0, "why": "Montagvormittag = 周一上午；am besten = 最好。"},
+   {"q": "确认时间合适，可以说：", "opts": ["Ja, das passt gut.", "Nein, das ist zu teuer.", "Ja, ich bin ein Termin."], "a": 0, "why": "Das passt gut = 很合适。"}
+  ]
+ },
+ {
+  "id": "train", "lvl": "A2", "emoji": "🚆", "zh": "买火车票", "de": "Am Fahrkartenschalter",
+  "goal": "买单程还是往返、出发时间、站台、是否换乘、票价。",
+  "lines": [
+   ["Reisende", "Guten Tag. Ich brauche eine Fahrkarte nach München.", "您好。我要一张去慕尼黑的票。"],
+   ["Schalter", "Einfach oder hin und zurück?", "单程还是往返？"],
+   ["Reisende", "Hin und zurück, bitte.", "往返。"],
+   ["Schalter", "Wann möchten Sie fahren?", "您想什么时候出发？"],
+   ["Reisende", "Morgen um acht Uhr.", "明天八点。"],
+   ["Schalter", "Auf Gleis 5. Die Fahrt dauert drei Stunden.", "5 号站台。车程三小时。"],
+   ["Reisende", "Muss ich umsteigen?", "我要换车吗？"],
+   ["Schalter", "Nein, der Zug fährt direkt.", "不用，这趟车直达。"],
+   ["Reisende", "Super. Was kostet das?", "太好了。多少钱？"],
+   ["Schalter", "89 Euro, bitte.", "89 欧元。"]
+  ],
+  "phr": [
+   ["Ich brauche eine Fahrkarte nach München.", "我要一张去慕尼黑的票。"],
+   ["Einfach oder hin und zurück?", "单程还是往返？"],
+   ["Muss ich umsteigen?", "我要换车吗？"],
+   ["Der Zug fährt direkt.", "这趟车直达。"],
+   ["Was kostet das?", "多少钱？"]
+  ],
+  "quiz": [
+   {"q": "售票员问 „Einfach oder hin und zurück?“，你要往返票：", "opts": ["Hin und zurück, bitte.", "Einfach, bitte.", "Direkt, bitte."], "a": 0, "why": "hin und zurück = 往返；einfach = 单程。"},
+   {"q": "你想问“我要换车吗？”：", "opts": ["Muss ich umsteigen?", "Muss ich aussteigen?", "Wo ist das Gleis?"], "a": 0, "why": "umsteigen = 换乘；aussteigen = 下车。"},
+   {"q": "想问票价：", "opts": ["Was kostet das?", "Wie lange dauert das?", "Wann fährt der Zug?"], "a": 0, "why": "Was kostet das? = 多少钱？"}
+  ]
+ },
+ {
+  "id": "post", "lvl": "A2", "emoji": "📮", "zh": "在邮局寄包裹", "de": "Ein Paket aufgeben",
+  "goal": "说明寄往哪里、多重、寄哪种方式、多久到、多少钱。",
+  "lines": [
+   ["Kundin", "Guten Tag. Ich möchte dieses Paket nach China schicken.", "您好。我想把这个包裹寄到中国。"],
+   ["Angestellte", "Wie schwer ist es?", "多重？"],
+   ["Kundin", "Ungefähr zwei Kilo.", "大约两公斤。"],
+   ["Angestellte", "Per Luftpost oder per Schiff?", "航空还是海运？"],
+   ["Kundin", "Per Luftpost, bitte. Wie lange dauert das?", "航空。要多久？"],
+   ["Angestellte", "Etwa zehn Tage.", "大约十天。"],
+   ["Kundin", "Was kostet das?", "多少钱？"],
+   ["Angestellte", "35 Euro. Bitte füllen Sie dieses Formular aus.", "35 欧。请填写这张单子。"],
+   ["Kundin", "Alles klar.", "好的。"]
+  ],
+  "phr": [
+   ["Ich möchte dieses Paket nach China schicken.", "我想把这个包裹寄到中国。"],
+   ["Wie schwer ist es?", "多重？"],
+   ["Wie lange dauert das?", "要多久？"],
+   ["Bitte füllen Sie dieses Formular aus.", "请填写这张表格。"]
+  ],
+  "quiz": [
+   {"q": "你想把这个包裹寄到中国：", "opts": ["Ich möchte dieses Paket nach China schicken.", "Ich möchte dieses Paket aus China holen.", "Ich habe ein Paket bekommen."], "a": 0, "why": "schicken = 寄；nach China = 到中国。"},
+   {"q": "你想问要多久：", "opts": ["Wie lange dauert das?", "Wie schwer ist es?", "Was kostet das?"], "a": 0, "why": "Wie lange dauert das? = 这要多久？"},
+   {"q": "工作人员说 „Bitte füllen Sie dieses Formular aus.“，意思是：", "opts": ["请填写这张表格。", "请在这里付款。", "请出示您的护照。"], "a": 0, "why": "ausfüllen = 填写；das Formular = 表格。"}
+  ]
+ },
+ {
+  "id": "doctor", "lvl": "A2", "emoji": "🩺", "zh": "看医生", "de": "Beim Arzt",
+  "goal": "说清哪里不舒服、多久了，听懂用药和休息的建议。",
+  "lines": [
+   ["Ärztin", "Guten Tag. Was führt Sie zu mir?", "您好。哪里不舒服？"],
+   ["Patient", "Ich fühle mich nicht gut. Ich habe Kopfschmerzen und Fieber.", "我不太舒服。我头疼、发烧。"],
+   ["Ärztin", "Seit wann haben Sie die Beschwerden?", "这些症状有多久了？"],
+   ["Patient", "Seit zwei Tagen.", "两天了。"],
+   ["Ärztin", "Haben Sie auch Husten?", "也咳嗽吗？"],
+   ["Patient", "Ja, ein bisschen.", "有一点。"],
+   ["Ärztin", "Machen Sie den Mund bitte auf. … Sie haben eine Erkältung.", "请张嘴……您感冒了。"],
+   ["Ärztin", "Nehmen Sie diese Tabletten dreimal täglich.", "这些药一天三次。"],
+   ["Patient", "Muss ich zu Hause bleiben?", "我需要在家休息吗？"],
+   ["Ärztin", "Ja, ruhen Sie sich zwei Tage aus.", "是的，休息两天。"]
+  ],
+  "phr": [
+   ["Was führt Sie zu mir?", "哪里不舒服？"],
+   ["Ich habe Kopfschmerzen und Fieber.", "我头疼、发烧。"],
+   ["Seit wann haben Sie die Beschwerden?", "这些症状有多久了？"],
+   ["Nehmen Sie diese Tabletten dreimal täglich.", "这些药一天三次。"],
+   ["Ruhen Sie sich aus.", "好好休息。"]
+  ],
+  "quiz": [
+   {"q": "医生问 „Was führt Sie zu mir?“，你说头疼发烧：", "opts": ["Ich habe Kopfschmerzen und Fieber.", "Ich habe Hunger und Durst.", "Ich bin Kopfschmerzen."], "a": 0, "why": "Ich habe + 身体部位 + schmerzen；Fieber = 发烧。"},
+   {"q": "医生问 „Seit wann haben Sie die Beschwerden?“，你回答两天了：", "opts": ["Seit zwei Tagen.", "In zwei Tagen.", "Vor zwei Tagen."], "a": 0, "why": "seit + 第三格表示“从……以来，持续……”。"},
+   {"q": "医生说 „Nehmen Sie diese Tabletten dreimal täglich.“，意思是：", "opts": ["这些药一天吃三次。", "这些药吃三天。", "这些药饭后吃。"], "a": 0, "why": "dreimal täglich = 每天三次。"}
+  ]
+ },
+ {
+  "id": "hotel", "lvl": "A2", "emoji": "🏨", "zh": "酒店入住", "de": "Im Hotel einchecken",
+  "goal": "报预订姓名、房型和晚数，问早餐、WiFi 和退房时间。",
+  "lines": [
+   ["Rezeption", "Guten Abend! Willkommen im Hotel. Haben Sie reserviert?", "晚上好！欢迎光临。您预订了吗？"],
+   ["Gast", "Ja, auf den Namen Wang. Ein Einzelzimmer für drei Nächte.", "是的，姓王。一间单人间，三晚。"],
+   ["Rezeption", "Ein Einzelzimmer, drei Nächte … Ja, hier ist Ihre Buchung. Ihren Pass, bitte.", "单人间，三晚……找到了。请出示护照。"],
+   ["Gast", "Bitte schön. Ist das Frühstück inklusive?", "给您。含早餐吗？"],
+   ["Rezeption", "Ja, von sieben bis zehn Uhr im Erdgeschoss. Ihr Zimmer ist 402.", "含，早上七点到十点，在一楼。您的房间是 402。"],
+   ["Gast", "Gibt es WLAN?", "有 WiFi 吗？"],
+   ["Rezeption", "Ja, das Passwort steht auf Ihrer Karte.", "有，密码在您的房卡上。"],
+   ["Gast", "Wann muss ich auschecken?", "几点退房？"],
+   ["Rezeption", "Bis elf Uhr. Guten Aufenthalt!", "十一点前。祝您入住愉快！"]
+  ],
+  "phr": [
+   ["Haben Sie reserviert?", "您预订了吗？"],
+   ["Ein Einzelzimmer für drei Nächte.", "一间单人间，住三晚。"],
+   ["Ist das Frühstück inklusive?", "含早餐吗？"],
+   ["Gibt es WLAN?", "有 WiFi 吗？"],
+   ["Wann muss ich auschecken?", "几点退房？"]
+  ],
+  "quiz": [
+   {"q": "前台问 „Haben Sie reserviert?“，你回答已预订、姓王：", "opts": ["Ja, auf den Namen Wang.", "Ja, ich heiße Reservierung.", "Nein, ich möchte reservieren."], "a": 0, "why": "auf den Namen + 姓 = 用……的名字预订。"},
+   {"q": "你想问含不含早餐：", "opts": ["Ist das Frühstück inklusive?", "Ist das Frühstück lecker?", "Wann ist das Frühstück?"], "a": 0, "why": "inklusive = 包含在内。"},
+   {"q": "你想问几点退房：", "opts": ["Wann muss ich auschecken?", "Wann muss ich einchecken?", "Wo ist mein Zimmer?"], "a": 0, "why": "auschecken = 退房；einchecken = 入住。"}
+  ]
+ },
+ {
+  "id": "flat", "lvl": "B1", "emoji": "🏠", "zh": "看房租房", "de": "Wohnungssuche",
+  "goal": "问面积、租金、杂费、入住时间和厨房，最后约看房。",
+  "lines": [
+   ["Vermieter", "Guten Tag, Sie interessieren sich für die Wohnung?", "您好，您对这套房子感兴趣？"],
+   ["Mieter", "Ja. Wie groß ist sie und was kostet die Miete?", "是的。房子多大，租金多少？"],
+   ["Vermieter", "58 Quadratmeter, 900 Euro warm.", "58 平米，含暖气 900 欧。"],
+   ["Mieter", "Sind die Nebenkosten in der Miete enthalten?", "杂费包含在租金里吗？"],
+   ["Vermieter", "Ja, Heizung und Wasser sind inklusive. Der Strom kommt extra.", "是的，暖气和自来水包含在内。电费另算。"],
+   ["Mieter", "Ab wann ist die Wohnung frei?", "什么时候可以入住？"],
+   ["Vermieter", "Ab dem ersten September.", "九月一日起。"],
+   ["Mieter", "Ist eine Küche vorhanden?", "有厨房吗？"],
+   ["Vermieter", "Ja, die Küche ist neu.", "有，厨房是新的。"],
+   ["Mieter", "Gut. Kann ich einen Termin zur Besichtigung machen?", "好。我能约个时间看房吗？"]
+  ],
+  "phr": [
+   ["Wie groß ist die Wohnung?", "房子多大？"],
+   ["Was kostet die Miete?", "租金多少？"],
+   ["Sind die Nebenkosten enthalten?", "杂费包含吗？"],
+   ["Ab wann ist die Wohnung frei?", "什么时候可以入住？"],
+   ["Kann ich einen Termin zur Besichtigung machen?", "我能约个时间看房吗？"]
+  ],
+  "quiz": [
+   {"q": "你想问租金多少：", "opts": ["Was kostet die Miete?", "Wie groß ist die Wohnung?", "Wie hoch ist das Haus?"], "a": 0, "why": "die Miete = 租金；was kostet = 多少钱。"},
+   {"q": "你想问什么时候可以入住：", "opts": ["Ab wann ist die Wohnung frei?", "Bis wann ist die Wohnung frei?", "Wie lange ist die Wohnung frei?"], "a": 0, "why": "ab wann = 从什么时候起；frei = 空出来、可入住。"},
+   {"q": "你想约时间看房：", "opts": ["Kann ich einen Termin zur Besichtigung machen?", "Kann ich die Wohnung bezahlen?", "Kann ich hier wohnen?"], "a": 0, "why": "die Besichtigung = 看房、参观。"}
+  ]
+ },
+ {
+  "id": "bank", "lvl": "B1", "emoji": "🏦", "zh": "银行开户", "de": "Ein Konto eröffnen",
+  "goal": "说清要开账户，提供证件和住址，问银行卡和网上转账。",
+  "lines": [
+   ["Mitarbeiter", "Guten Tag! Wie kann ich Ihnen helfen?", "您好！有什么可以帮您？"],
+   ["Kunde", "Ich möchte ein Girokonto eröffnen.", "我想开一个转账账户。"],
+   ["Mitarbeiter", "Haben Sie Ihren Ausweis und Ihre Meldebescheinigung dabei?", "您带身份证件和登记证明了吗？"],
+   ["Kunde", "Ja, hier bitte.", "带了，给您。"],
+   ["Mitarbeiter", "Danke. Wie lautet Ihre Anschrift?", "谢谢。您的住址是？"],
+   ["Kunde", "Musterstraße 12, 10115 Berlin.", "柏林，Musterstraße 12 号，邮编 10115。"],
+   ["Mitarbeiter", "Und Ihre Telefonnummer?", "您的电话呢？"],
+   ["Kunde", "0176 7654321.", "0176 7654321。"],
+   ["Mitarbeiter", "Eine Karte bekommen Sie in etwa einer Woche per Post.", "卡大约一周后邮寄给您。"],
+   ["Kunde", "Kann ich online überweisen?", "我可以网上转账吗？"],
+   ["Mitarbeiter", "Ja, mit der App.", "可以，用 App。"]
+  ],
+  "phr": [
+   ["Ich möchte ein Konto eröffnen.", "我想开个账户。"],
+   ["Wie lautet Ihre Anschrift?", "您的住址是？"],
+   ["Die Karte kommt per Post.", "卡会邮寄过来。"],
+   ["Kann ich online überweisen?", "我可以网上转账吗？"]
+  ],
+  "quiz": [
+   {"q": "你想开户：", "opts": ["Ich möchte ein Girokonto eröffnen.", "Ich möchte ein Konto schließen.", "Ich habe kein Konto."], "a": 0, "why": "eröffnen = 开（账户）；schließen = 关。"},
+   {"q": "银行职员问你的住址：", "opts": ["Wie lautet Ihre Anschrift?", "Wie lautet Ihr Name?", "Woher kommen Sie?"], "a": 0, "why": "Anschrift = 地址（书面语）；Wie lautet …? = ……是什么？"},
+   {"q": "你想问能不能网上转账：", "opts": ["Kann ich online überweisen?", "Kann ich online bezahlen?", "Kann ich online einkaufen?"], "a": 0, "why": "überweisen = 转账；überweisen 的宾语是钱。"}
+  ]
+ },
+ {
+  "id": "job", "lvl": "B1", "emoji": "💼", "zh": "求职面试", "de": "Beim Vorstellungsgespräch",
+  "goal": "介绍经历、说动机和优缺点、回答什么时候能入职。",
+  "lines": [
+   ["Personal", "Guten Tag, Herr Zhang. Erzählen Sie mir bitte etwas über sich.", "您好，张先生。请介绍一下自己。"],
+   ["Bewerber", "Guten Tag. Ich habe in China Informatik studiert und zwei Jahre als Softwareentwickler gearbeitet.", "您好。我在中国学计算机，做了两年软件开发。"],
+   ["Personal", "Warum möchten Sie zu uns kommen?", "您为什么想来我们公司？"],
+   ["Bewerber", "Ihr Unternehmen ist international und arbeitet an spannenden Projekten.", "贵公司是国际化企业，做的项目很有意思。"],
+   ["Personal", "Was sind Ihre Stärken?", "您的优势是什么？"],
+   ["Bewerber", "Ich arbeite gern im Team und löse Probleme systematisch.", "我喜欢团队合作，也善于系统地解决问题。"],
+   ["Personal", "Und Ihre Schwächen?", "您的缺点呢？"],
+   ["Bewerber", "Manchmal bin ich zu genau. Daran arbeite ich.", "有时我过于较真，我正在改进。"],
+   ["Personal", "Wann könnten Sie anfangen?", "您什么时候能入职？"],
+   ["Bewerber", "Ab dem ersten Oktober.", "十月一日起。"],
+   ["Personal", "Vielen Dank. Wir melden uns in einer Woche.", "谢谢。我们一周内联系您。"]
+  ],
+  "phr": [
+   ["Erzählen Sie mir etwas über sich.", "请介绍一下自己。"],
+   ["Was sind Ihre Stärken?", "您的优势是什么？"],
+   ["Was sind Ihre Schwächen?", "您的缺点是什么？"],
+   ["Wann könnten Sie anfangen?", "您什么时候能入职？"],
+   ["Wir melden uns.", "我们会联系您。"]
+  ],
+  "quiz": [
+   {"q": "面试官问 „Was sind Ihre Stärken?“，你想说“我喜欢团队合作”：", "opts": ["Ich arbeite gern im Team.", "Ich arbeite gern allein.", "Ich bin ein Team."], "a": 0, "why": "Stärke = 长处；im Team arbeiten = 团队合作。"},
+   {"q": "面试官问 „Wann könnten Sie anfangen?“，你想说十月一日起：", "opts": ["Ab dem ersten Oktober.", "Bis zum ersten Oktober.", "Im ersten Oktober."], "a": 0, "why": "ab + 第三格 = 从……开始；könnten 是礼貌的 could。"},
+   {"q": "面试官问 „Warum möchten Sie zu uns kommen?“，回答动机：", "opts": ["Ihr Unternehmen ist international und arbeitet an spannenden Projekten.", "Ich bin international und arbeite an einem Projekt.", "Ich komme, weil ich einen Termin habe."], "a": 0, "why": "问动机时，说清为什么是这家公司。"}
+  ]
+ },
+ {
+  "id": "complaint", "lvl": "B1", "emoji": "📣", "zh": "投诉与说明问题", "de": "Sich beschweren",
+  "goal": "不吵架但把问题说清楚：菜凉了、饮料没来、等了太久。",
+  "lines": [
+   ["Gast", "Entschuldigung, das Essen ist kalt.", "不好意思，这菜是凉的。"],
+   ["Kellner", "Das tut mir leid. Was kann ich tun?", "很抱歉。我能做什么？"],
+   ["Gast", "Ich hätte es gern warm.", "我想要热的。"],
+   ["Kellner", "Natürlich, ich bringe es sofort zurück.", "当然，我马上拿回去。"]
+  ,
+   ["Gast", "Außerdem fehlt mein Getränk.", "另外我的饮料还没来。"],
+   ["Kellner", "Oh, das tut mir leid. Ich bringe es gleich.", "哦，抱歉，我马上拿来。"],
+   ["Gast", "Danke. Aber ich habe eine Stunde gewartet.", "谢谢。但我等了一个小时。"],
+   ["Kellner", "Das darf nicht passieren. Die Rechnung geht auf das Haus.", "这种事不应该发生。这顿我们请。"],
+   ["Gast", "Das ist nett. Danke.", "那挺好。谢谢。"]
+  ],
+  "phr": [
+   ["Das Essen ist kalt.", "菜是凉的。"],
+   ["Das tut mir leid.", "很抱歉。"],
+   ["Das darf nicht passieren.", "这种事不应该发生。"],
+   ["Die Rechnung geht auf das Haus.", "这顿我们请。"]
+  ],
+  "quiz": [
+   {"q": "菜是凉的，你想投诉：", "opts": ["Entschuldigung, das Essen ist kalt.", "Entschuldigung, das Essen ist warm.", "Danke, das Essen ist kalt."], "a": 0, "why": "kalt = 凉；warm = 温。"},
+   {"q": "你想说“我想要热的”：", "opts": ["Ich hätte es gern warm.", "Ich habe es gern kalt.", "Ich hätte gern eine Rechnung."], "a": 0, "why": "hätte gern = 想要（礼貌）；warm = 热的。"},
+   {"q": "服务员说 „Die Rechnung geht auf das Haus.“，意思是：", "opts": ["这顿我们请客。", "请把账单拿到房子那边。", "账单要寄到家里。"], "a": 0, "why": "etwas geht auf das Haus = 由店家买单。"}
+  ]
+ },
+ {
+  "id": "smalltalk", "lvl": "B1", "emoji": "🥪", "zh": "同事闲聊与约饭", "de": "Small Talk im Büro",
+  "goal": "聊周末、约午饭、提建议、定时间。",
+  "lines": [
+   ["Kollegin", "Na, wie war dein Wochenende?", "哎，周末怎么样？"],
+   ["Kollege", "Super. Ich war mit Freunden im Park. Und deins?", "很棒。我和朋友去了公园。你呢？"],
+   ["Kollegin", "Ich habe nur zu Hause gearbeitet.", "我就在家干活了。"],
+   ["Kollege", "Oh, das klingt anstrengend.", "哦，听起来挺累的。"],
+   ["Kollegin", "Gehen wir heute Mittag zusammen essen?", "今天中午一起去吃饭吗？"],
+   ["Kollege", "Gern. Hast du einen Vorschlag?", "好啊。你有什么建议？"],
+   ["Kollegin", "Es gibt ein neues Café um die Ecke.", "拐角有家新开的咖啡馆。"],
+   ["Kollege", "Klingt gut. Um halb eins?", "听起来不错。十二点半？"],
+   ["Kollegin", "Passt. Bis gleich!", "可以。一会儿见！"]
+  ],
+  "phr": [
+   ["Wie war dein Wochenende?", "你周末怎么样？"],
+   ["Gehen wir heute Mittag zusammen essen?", "今天中午一起去吃饭吗？"],
+   ["Hast du einen Vorschlag?", "你有什么建议？"],
+   ["Um halb eins.", "十二点半。"]
+  ],
+  "quiz": [
+   {"q": "你想约同事今天中午一起吃饭：", "opts": ["Gehen wir heute Mittag zusammen essen?", "Gehen wir heute Abend zusammen essen?", "Hast du heute Mittag gegessen?"], "a": 0, "why": "Gehen wir …? 是提议；zusammen = 一起。"},
+   {"q": "你想问对方有什么建议：", "opts": ["Hast du einen Vorschlag?", "Hast du einen Termin?", "Hast du ein Café?"], "a": 0, "why": "der Vorschlag = 建议。"},
+   {"q": "你说“十二点半”：", "opts": ["Um halb eins.", "Um eins.", "Um halb zwei."], "a": 0, "why": "halb eins = 十二点半（半点到一点）。"}
+  ]
+ },
+ {
+  "id": "emergency", "lvl": "B1", "emoji": "🚑", "zh": "紧急情况求助", "de": "Im Notfall Hilfe holen",
+  "goal": "会喊人帮忙、报火警电话和地址、说清有没有人受伤。",
+  "lines": [
+   ["Zeuge", "Feuer! Rufen Sie die Feuerwehr!", "着火了！快叫消防队！"],
+   ["Passant", "Wie ist die Nummer?", "号码是多少？"],
+   ["Zeuge", "Die Notrufnummer ist 112.", "紧急电话是 112。"],
+   ["Passant", "Ich rufe an. … Ja, hier brennt es. Die Adresse ist Bahnhofstraße 5.", "我打。……是的，这里着火了。地址是火车站大街 5 号。"],
+   ["Zeuge", "Ist jemand im Haus?", "楼里有人吗？"],
+   ["Passant", "Ich glaube, im zweiten Stock ist eine Frau.", "我觉得二楼有位女士。"],
+   ["Zeuge", "Bitte bleiben Sie ruhig!", "请保持冷静！"],
+   ["Feuerwehr", "Sind Sie verletzt?", "您受伤了吗？"],
+   ["Passant", "Nein, ich bin okay. Danke!", "没有，我没事。谢谢！"]
+  ],
+  "phr": [
+   ["Rufen Sie die Feuerwehr!", "快叫消防队！"],
+   ["Die Notrufnummer ist 112.", "紧急电话是 112。"],
+   ["Hier brennt es.", "这里着火了。"],
+   ["Bitte bleiben Sie ruhig!", "请保持冷静！"],
+   ["Sind Sie verletzt?", "您受伤了吗？"]
+  ],
+  "quiz": [
+   {"q": "德国的紧急报警/火警电话是：", "opts": ["112", "110", "999"], "a": 0, "why": "112 是欧盟通用紧急电话（消防、救护）；110 是德国报警电话。"},
+   {"q": "电话里说“这里着火了”：", "opts": ["Hier brennt es.", "Hier ist es kalt.", "Hier wohnt es."], "a": 0, "why": "brennen = 燃烧；es brennt = 着火了。"},
+   {"q": "消防员问 „Sind Sie verletzt?“，你想说“没有，我没事”：", "opts": ["Nein, ich bin okay.", "Ja, ich bin verletzt.", "Nein, ich bin ein Arzt."], "a": 0, "why": "verletzt = 受伤的；ich bin okay = 我没事。"}
+  ]
+ }
+]

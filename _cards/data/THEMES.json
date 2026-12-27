@@ -1,0 +1,127 @@
+{
+ "greet": {
+  "zh": "问候交际",
+  "emoji": "👋",
+  "color": "#b98a2e"
+ },
+ "people": {
+  "zh": "人物",
+  "emoji": "👤",
+  "color": "#8a6aa8"
+ },
+ "family": {
+  "zh": "家庭",
+  "emoji": "👪",
+  "color": "#c25f6a"
+ },
+ "food": {
+  "zh": "饮食",
+  "emoji": "🍽️",
+  "color": "#c9722c"
+ },
+ "drink": {
+  "zh": "饮品",
+  "emoji": "☕",
+  "color": "#9a6b3f"
+ },
+ "home": {
+  "zh": "居住",
+  "emoji": "🏠",
+  "color": "#6d8a54"
+ },
+ "study": {
+  "zh": "学习",
+  "emoji": "📚",
+  "color": "#2b6a9b"
+ },
+ "work": {
+  "zh": "工作",
+  "emoji": "💼",
+  "color": "#7a6045"
+ },
+ "time": {
+  "zh": "时间",
+  "emoji": "⏰",
+  "color": "#b07d1a"
+ },
+ "city": {
+  "zh": "城市",
+  "emoji": "🏙️",
+  "color": "#5b7c99"
+ },
+ "travel": {
+  "zh": "旅行",
+  "emoji": "✈️",
+  "color": "#2f7d8c"
+ },
+ "body": {
+  "zh": "身体",
+  "emoji": "💪",
+  "color": "#b5545e"
+ },
+ "health": {
+  "zh": "健康",
+  "emoji": "🏥",
+  "color": "#3f8a6a"
+ },
+ "clothes": {
+  "zh": "衣物",
+  "emoji": "👕",
+  "color": "#8a6f9e"
+ },
+ "weather": {
+  "zh": "天气",
+  "emoji": "🌦️",
+  "color": "#5d8fb5"
+ },
+ "nature": {
+  "zh": "自然与环境",
+  "emoji": "🌿",
+  "color": "#4f8a4f"
+ },
+ "media": {
+  "zh": "媒体",
+  "emoji": "📱",
+  "color": "#4b6fa8"
+ },
+ "culture": {
+  "zh": "文化",
+  "emoji": "🎭",
+  "color": "#9a5b8a"
+ },
+ "society": {
+  "zh": "社会",
+  "emoji": "🤝",
+  "color": "#b06a3f"
+ },
+ "money": {
+  "zh": "经济",
+  "emoji": "💶",
+  "color": "#a8892f"
+ },
+ "leisure": {
+  "zh": "休闲",
+  "emoji": "🎯",
+  "color": "#4f8a7a"
+ },
+ "tech": {
+  "zh": "科技",
+  "emoji": "🤖",
+  "color": "#4a6c8c"
+ },
+ "language": {
+  "zh": "语言",
+  "emoji": "🗣️",
+  "color": "#2b7f7a"
+ },
+ "ethics": {
+  "zh": "伦理",
+  "emoji": "⚖️",
+  "color": "#7d6a55"
+ },
+ "vocab": {
+  "zh": "Worttag 词书",
+  "emoji": "📚",
+  "color": "#6b7f99"
+ }
+}

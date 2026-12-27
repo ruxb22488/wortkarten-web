@@ -1,0 +1,1364 @@
+[
+ {
+  "id": "A1-1",
+  "lvl": "A1",
+  "n": 1,
+  "de": "Treffen im Café",
+  "zh": "在咖啡馆见面",
+  "theme": "greet",
+  "gram": [
+   "动词现在时",
+   "sein / haben",
+   "特殊疑问句"
+  ],
+  "phrases": [
+   [
+    "Guten Tag! Wie heißen Sie?",
+    "您好！您怎么称呼？"
+   ],
+   [
+    "Ich komme aus China.",
+    "我来自中国。"
+   ],
+   [
+    "Was möchten Sie trinken?",
+    "您想喝点什么？"
+   ]
+  ]
+ },
+ {
+  "id": "A1-2",
+  "lvl": "A1",
+  "n": 2,
+  "de": "Im Kurs",
+  "zh": "在语言班",
+  "theme": "study",
+  "gram": [
+   "名词性别与复数",
+   "定冠词",
+   "一般疑问句"
+  ],
+  "phrases": [
+   [
+    "Ist hier noch frei?",
+    "这里还有人吗？"
+   ],
+   [
+    "Wie sagt man das auf Deutsch?",
+    "这个用德语怎么说？"
+   ],
+   [
+    "Ich verstehe das nicht.",
+    "我不明白。"
+   ]
+  ]
+ },
+ {
+  "id": "A1-3",
+  "lvl": "A1",
+  "n": 3,
+  "de": "Grüße aus Europa",
+  "zh": "来自欧洲的问候",
+  "theme": "language",
+  "gram": [
+   "动词变位",
+   "国家与语言",
+   "W-疑问句"
+  ],
+  "phrases": [
+   [
+    "Woher kommst du?",
+    "你从哪里来？"
+   ],
+   [
+    "Ich spreche ein bisschen Deutsch.",
+    "我会说一点德语。"
+   ],
+   [
+    "Wo wohnst du?",
+    "你住在哪里？"
+   ]
+  ]
+ },
+ {
+  "id": "A1-4",
+  "lvl": "A1",
+  "n": 4,
+  "de": "Menschen und Häuser",
+  "zh": "人与房屋",
+  "theme": "family",
+  "gram": [
+   "物主冠词",
+   "第四格",
+   "es gibt + 四格"
+  ],
+  "phrases": [
+   [
+    "Das ist meine Familie.",
+    "这是我的家人。"
+   ],
+   [
+    "Wir wohnen in einer Wohnung.",
+    "我们住在一套公寓里。"
+   ],
+   [
+    "Es gibt drei Zimmer.",
+    "有三个房间。"
+   ]
+  ]
+ },
+ {
+  "id": "A1-5",
+  "lvl": "A1",
+  "n": 5,
+  "de": "Termine",
+  "zh": "约会与时间",
+  "theme": "time",
+  "gram": [
+   "时间介词",
+   "数字与钟点",
+   "情态动词",
+   "序数词与日期"
+  ],
+  "phrases": [
+   [
+    "Wann hast du Zeit?",
+    "你什么时候有空？"
+   ],
+   [
+    "Am Montag um zehn.",
+    "周一十点。"
+   ],
+   [
+    "Ich muss noch arbeiten.",
+    "我还得工作。"
+   ]
+  ]
+ },
+ {
+  "id": "A1-6",
+  "lvl": "A1",
+  "n": 6,
+  "de": "Orientierung",
+  "zh": "问路与方位",
+  "theme": "city",
+  "gram": [
+   "方位介词",
+   "命令式",
+   "可分动词"
+  ],
+  "phrases": [
+   [
+    "Entschuldigung, wo ist der Bahnhof?",
+    "请问火车站在哪里？"
+   ],
+   [
+    "Gehen Sie geradeaus.",
+    "您一直往前走。"
+   ],
+   [
+    "Nehmen Sie die U-Bahn.",
+    "您坐地铁。"
+   ]
+  ]
+ },
+ {
+  "id": "A1-7",
+  "lvl": "A1",
+  "n": 7,
+  "de": "Berufe",
+  "zh": "职业",
+  "theme": "work",
+  "gram": [
+   "情态动词",
+   "第三格",
+   "否定词 kein"
+  ],
+  "phrases": [
+   [
+    "Was machen Sie beruflich?",
+    "您做什么工作？"
+   ],
+   [
+    "Ich arbeite als Ingenieur.",
+    "我是工程师。"
+   ],
+   [
+    "Ich kann gut Englisch.",
+    "我英语很好。"
+   ]
+  ]
+ },
+ {
+  "id": "A1-8",
+  "lvl": "A1",
+  "n": 8,
+  "de": "Berlin sehen",
+  "zh": "游柏林",
+  "theme": "culture",
+  "gram": [
+   "可分动词",
+   "过去时",
+   "地点介词"
+  ],
+  "phrases": [
+   [
+    "Ich möchte Berlin sehen.",
+    "我想看看柏林。"
+   ],
+   [
+    "Der Turm ist sehr hoch.",
+    "这座塔很高。"
+   ],
+   [
+    "Wir besuchen das Museum.",
+    "我们参观博物馆。"
+   ]
+  ]
+ },
+ {
+  "id": "A1-9",
+  "lvl": "A1",
+  "n": 9,
+  "de": "Ferien und Urlaub",
+  "zh": "假期与旅行",
+  "theme": "travel",
+  "gram": [
+   "现在完成时",
+   "时间状语",
+   "方向介词"
+  ],
+  "phrases": [
+   [
+    "Wir fahren ans Meer.",
+    "我们去海边。"
+   ],
+   [
+    "Ich habe den Urlaub gebucht.",
+    "我订好了假期。"
+   ],
+   [
+    "Wie lange bleibt ihr?",
+    "你们待多久？"
+   ]
+  ]
+ },
+ {
+  "id": "A1-10",
+  "lvl": "A1",
+  "n": 10,
+  "de": "Essen und trinken",
+  "zh": "吃与喝",
+  "theme": "food",
+  "gram": [
+   "第四格",
+   "否定冠词",
+   "情态动词"
+  ],
+  "phrases": [
+   [
+    "Ich esse kein Fleisch.",
+    "我不吃肉。"
+   ],
+   [
+    "Die Speisekarte, bitte.",
+    "请给我菜单。"
+   ],
+   [
+    "Das schmeckt sehr gut.",
+    "这很好吃。"
+   ]
+  ]
+ },
+ {
+  "id": "A1-11",
+  "lvl": "A1",
+  "n": 11,
+  "de": "Kleidung und Wetter",
+  "zh": "衣物与天气",
+  "theme": "clothes",
+  "gram": [
+   "形容词作表语",
+   "天气表达",
+   "比较级入门"
+  ],
+  "phrases": [
+   [
+    "Wie ist das Wetter heute?",
+    "今天天气怎么样？"
+   ],
+   [
+    "Es ist kalt und windig.",
+    "又冷又刮风。"
+   ],
+   [
+    "Die Jacke ist zu teuer.",
+    "这件夹克太贵了。"
+   ]
+  ]
+ },
+ {
+  "id": "A1-12",
+  "lvl": "A1",
+  "n": 12,
+  "de": "Körper und Gesundheit",
+  "zh": "身体与健康",
+  "theme": "health",
+  "gram": [
+   "情态动词",
+   "命令式",
+   "第三格"
+  ],
+  "phrases": [
+   [
+    "Ich habe Kopfschmerzen.",
+    "我头疼。"
+   ],
+   [
+    "Sie sollten zum Arzt gehen.",
+    "您应该去看医生。"
+   ],
+   [
+    "Gute Besserung!",
+    "祝早日康复！"
+   ]
+  ]
+ },
+ {
+  "id": "A2-1",
+  "lvl": "A2",
+  "n": 1,
+  "de": "Sprachen und Biografien",
+  "zh": "语言与人生",
+  "theme": "language",
+  "gram": [
+   "现在完成时",
+   "过去时",
+   "时间从句",
+   "并列连词 und / aber / oder / denn / sondern"
+  ],
+  "phrases": [
+   [
+    "Ich bin in China aufgewachsen.",
+    "我在中国长大。"
+   ],
+   [
+    "Seit wann lernen Sie Deutsch?",
+    "您从什么时候开始学德语？"
+   ],
+   [
+    "Ich habe die Prüfung bestanden.",
+    "我通过了考试。"
+   ]
+  ]
+ },
+ {
+  "id": "A2-2",
+  "lvl": "A2",
+  "n": 2,
+  "de": "Familienalbum",
+  "zh": "家庭相册",
+  "theme": "family",
+  "gram": [
+   "物主冠词变格",
+   "第二格",
+   "关系从句入门",
+   "指示代词 dieser / jener / der",
+   "名词性物主代词 meiner / deiner …"
+  ],
+  "phrases": [
+   [
+    "Das ist ein Foto von meiner Familie.",
+    "这是一张我家人的照片。"
+   ],
+   [
+    "Meine Großeltern leben auf dem Land.",
+    "我的祖父母住在乡下。"
+   ],
+   [
+    "Wir sind zu einer Hochzeit eingeladen.",
+    "我们被邀请参加婚礼。"
+   ]
+  ]
+ },
+ {
+  "id": "A2-3",
+  "lvl": "A2",
+  "n": 3,
+  "de": "Reisen und Mobilität",
+  "zh": "旅行与出行",
+  "theme": "travel",
+  "gram": [
+   "现在完成时",
+   "介词搭配",
+   "情态动词"
+  ],
+  "phrases": [
+   [
+    "Ich habe den Zug verpasst.",
+    "我错过了火车。"
+   ],
+   [
+    "Der Zug hat zwanzig Minuten Verspätung.",
+    "火车晚点二十分钟。"
+   ],
+   [
+    "Kann ich umbuchen?",
+    "我可以改签吗？"
+   ]
+  ]
+ },
+ {
+  "id": "A2-4",
+  "lvl": "A2",
+  "n": 4,
+  "de": "Aktiv in der Freizeit",
+  "zh": "积极休闲",
+  "theme": "leisure",
+  "gram": [
+   "反身动词",
+   "可分动词",
+   "频率副词"
+  ],
+  "phrases": [
+   [
+    "Ich treffe mich mit Freunden.",
+    "我和朋友见面。"
+   ],
+   [
+    "Wir gehen jeden Samstag schwimmen.",
+    "我们每周六去游泳。"
+   ],
+   [
+    "Sport macht mir Spaß.",
+    "运动让我快乐。"
+   ]
+  ]
+ },
+ {
+  "id": "A2-5",
+  "lvl": "A2",
+  "n": 5,
+  "de": "Medien",
+  "zh": "媒体",
+  "theme": "media",
+  "gram": [
+   "关系从句",
+   "被动语态入门",
+   "介词搭配"
+  ],
+  "phrases": [
+   [
+    "Ich informiere mich im Internet.",
+    "我在网上获取信息。"
+   ],
+   [
+    "Die Sendung hat mir gefallen.",
+    "这个节目我很喜欢。"
+   ],
+   [
+    "Das steht in der Zeitung.",
+    "这在报纸上写着。"
+   ]
+  ]
+ },
+ {
+  "id": "A2-6",
+  "lvl": "A2",
+  "n": 6,
+  "de": "Ausgehen",
+  "zh": "外出就餐与娱乐",
+  "theme": "food",
+  "gram": [
+   "情态动词",
+   "第三格",
+   "命令式",
+   "不定代词 man / jemand / etwas"
+  ],
+  "phrases": [
+   [
+    "Wollen wir zusammen essen gehen?",
+    "我们一起去吃饭吧？"
+   ],
+   [
+    "Ich möchte einen Tisch reservieren.",
+    "我想订一张桌子。"
+   ],
+   [
+    "Die Rechnung, bitte.",
+    "请结账。"
+   ]
+  ]
+ },
+ {
+  "id": "A2-7",
+  "lvl": "A2",
+  "n": 7,
+  "de": "Zu Hause",
+  "zh": "居家",
+  "theme": "home",
+  "gram": [
+   "方位介词",
+   "第三格",
+   "形容词词尾入门"
+  ],
+  "phrases": [
+   [
+    "Die Wohnung ist zu teuer.",
+    "这套公寓太贵了。"
+   ],
+   [
+    "Wir suchen eine Wohnung mit Balkon.",
+    "我们在找带阳台的公寓。"
+   ],
+   [
+    "Die Miete ist mir zu hoch.",
+    "房租对我来说太高了。"
+   ]
+  ]
+ },
+ {
+  "id": "A2-8",
+  "lvl": "A2",
+  "n": 8,
+  "de": "Kultur erleben",
+  "zh": "体验文化",
+  "theme": "culture",
+  "gram": [
+   "现在完成时",
+   "被动语态",
+   "关系从句"
+  ],
+  "phrases": [
+   [
+    "Die Ausstellung wurde gestern eröffnet.",
+    "展览昨天开幕。"
+   ],
+   [
+    "Ich interessiere mich für Musik.",
+    "我对音乐感兴趣。"
+   ],
+   [
+    "Das Konzert war ausverkauft.",
+    "音乐会售罄了。"
+   ]
+  ]
+ },
+ {
+  "id": "A2-9",
+  "lvl": "A2",
+  "n": 9,
+  "de": "Arbeitswelten",
+  "zh": "职场",
+  "theme": "work",
+  "gram": [
+   "情态动词",
+   "现在完成时",
+   "从句"
+  ],
+  "phrases": [
+   [
+    "Ich bewerbe mich um eine Stelle.",
+    "我在申请一个职位。"
+   ],
+   [
+    "Das Gehalt ist mir wichtig.",
+    "工资对我很重要。"
+   ],
+   [
+    "Ich arbeite gern im Team.",
+    "我喜欢团队合作。"
+   ]
+  ]
+ },
+ {
+  "id": "A2-10",
+  "lvl": "A2",
+  "n": 10,
+  "de": "Feste und Geschenke",
+  "zh": "节日与礼物",
+  "theme": "society",
+  "gram": [
+   "第三格",
+   "现在完成时",
+   "情态动词"
+  ],
+  "phrases": [
+   [
+    "Herzlichen Glückwunsch zum Geburtstag!",
+    "生日快乐！"
+   ],
+   [
+    "Ich schenke dir etwas Schönes.",
+    "我送你一件好东西。"
+   ],
+   [
+    "Wir feiern am Samstag.",
+    "我们周六庆祝。"
+   ]
+  ]
+ },
+ {
+  "id": "A2-11",
+  "lvl": "A2",
+  "n": 11,
+  "de": "Mit allen Sinnen",
+  "zh": "五官与感知",
+  "theme": "body",
+  "gram": [
+   "感官动词",
+   "形容词",
+   "比较级",
+   "比较从句 als / wie"
+  ],
+  "phrases": [
+   [
+    "Das riecht gut.",
+    "这闻起来很香。"
+   ],
+   [
+    "Die Suppe schmeckt ein bisschen salzig.",
+    "汤有点咸。"
+   ],
+   [
+    "Das fühlt sich weich an.",
+    "这摸起来很软。"
+   ]
+  ]
+ },
+ {
+  "id": "A2-12",
+  "lvl": "A2",
+  "n": 12,
+  "de": "Erfindungen und Erfinder",
+  "zh": "发明与发明家",
+  "theme": "tech",
+  "gram": [
+   "被动语态",
+   "过去时",
+   "关系从句"
+  ],
+  "phrases": [
+   [
+    "Das Telefon wurde 1876 erfunden.",
+    "电话发明于1876年。"
+   ],
+   [
+    "Die Maschine funktioniert nicht.",
+    "机器坏了。"
+   ],
+   [
+    "Wer hat das erfunden?",
+    "这是谁发明的？"
+   ]
+  ]
+ },
+ {
+  "id": "B1-1",
+  "lvl": "B1",
+  "n": 1,
+  "de": "Zeit sehen",
+  "zh": "看待时间",
+  "theme": "time",
+  "gram": [
+   "名词化",
+   "时间从句",
+   "情态动词",
+   "时间从句：als / wenn / seit / während / bis",
+   "过去完成时（Plusquamperfekt）"
+  ],
+  "phrases": [
+   [
+    "Ich stehe ständig unter Zeitdruck.",
+    "我总是处于时间压力下。"
+   ],
+   [
+    "Bevor ich anfange, mache ich einen Plan.",
+    "开始前我先做个计划。"
+   ],
+   [
+    "Zeit ist knapp.",
+    "时间很紧。"
+   ]
+  ]
+ },
+ {
+  "id": "B1-2",
+  "lvl": "B1",
+  "n": 2,
+  "de": "Wohnen",
+  "zh": "居住",
+  "theme": "home",
+  "gram": [
+   "第二格",
+   "形容词词尾",
+   "关系从句",
+   "形容词名词化"
+  ],
+  "phrases": [
+   [
+    "Die Wohnung, die ich gefunden habe, ist klein.",
+    "我找到的公寓很小。"
+   ],
+   [
+    "Der Vermieter will die Miete erhöhen.",
+    "房东想涨房租。"
+   ],
+   [
+    "Wir ziehen nächsten Monat um.",
+    "我们下个月搬家。"
+   ]
+  ]
+ },
+ {
+  "id": "B1-3",
+  "lvl": "B1",
+  "n": 3,
+  "de": "Arbeit",
+  "zh": "工作",
+  "theme": "work",
+  "gram": [
+   "被动语态",
+   "虚拟式 II",
+   "宾语从句"
+  ],
+  "phrases": [
+   [
+    "Ich habe mich um die Stelle beworben.",
+    "我申请了这个职位。"
+   ],
+   [
+    "An deiner Stelle würde ich das Gespräch vorbereiten.",
+    "换作我会准备这次谈话。"
+   ],
+   [
+    "Der Vertrag muss bis Freitag unterschrieben werden.",
+    "合同必须在周五前签署。"
+   ]
+  ]
+ },
+ {
+  "id": "B1-4",
+  "lvl": "B1",
+  "n": 4,
+  "de": "Gesundheit",
+  "zh": "健康",
+  "theme": "health",
+  "gram": [
+   "情态动词",
+   "被动语态",
+   "原因从句",
+   "情态动词的完成时"
+  ],
+  "phrases": [
+   [
+    "Ich habe mich erkältet.",
+    "我感冒了。"
+   ],
+   [
+    "Du solltest mehr schlafen.",
+    "你应该多睡觉。"
+   ],
+   [
+    "Weil ich viel sitze, habe ich Rückenschmerzen.",
+    "因为久坐，我背疼。"
+   ]
+  ]
+ },
+ {
+  "id": "B1-5",
+  "lvl": "B1",
+  "n": 5,
+  "de": "Medien",
+  "zh": "媒体",
+  "theme": "media",
+  "gram": [
+   "关系从句",
+   "被动替代形式",
+   "介词搭配"
+  ],
+  "phrases": [
+   [
+    "Die Studie zeigt, dass Medien den Alltag prägen.",
+    "研究表明媒体塑造日常。"
+   ],
+   [
+    "Die Nachricht lässt sich leicht überprüfen.",
+    "这条消息很容易核实。"
+   ],
+   [
+    "Ich achte auf glaubwürdige Quellen.",
+    "我注意可信来源。"
+   ]
+  ]
+ },
+ {
+  "id": "B1-6",
+  "lvl": "B1",
+  "n": 6,
+  "de": "Umwelt",
+  "zh": "环境",
+  "theme": "nature",
+  "gram": [
+   "被动语态",
+   "um … zu",
+   "名词化"
+  ],
+  "phrases": [
+   [
+    "Wir müssen die Umwelt schützen.",
+    "我们必须保护环境。"
+   ],
+   [
+    "Man sollte Müll trennen, um Ressourcen zu sparen.",
+    "应该分类垃圾以节约资源。"
+   ],
+   [
+    "Der Klimawandel wird oft diskutiert.",
+    "气候变化常被讨论。"
+   ]
+  ]
+ },
+ {
+  "id": "B1-7",
+  "lvl": "B1",
+  "n": 7,
+  "de": "Reisen",
+  "zh": "旅行",
+  "theme": "travel",
+  "gram": [
+   "现在完成时",
+   "关系从句",
+   "介词"
+  ],
+  "phrases": [
+   [
+    "Die Unterkunft, die wir gebucht haben, war günstig.",
+    "我们订的住宿很便宜。"
+   ],
+   [
+    "Ich habe drei Tage in Wien verbracht.",
+    "我在维也纳待了三天。"
+   ],
+   [
+    "Die Stadt ist für ihre Sehenswürdigkeiten bekannt.",
+    "这座城市以名胜著称。"
+   ]
+  ]
+ },
+ {
+  "id": "B1-8",
+  "lvl": "B1",
+  "n": 8,
+  "de": "Gesellschaft",
+  "zh": "社会",
+  "theme": "society",
+  "gram": [
+   "被动语态",
+   "虚拟式 II",
+   "让步从句"
+  ],
+  "phrases": [
+   [
+    "Integration braucht Zeit und Geduld.",
+    "融入需要时间和耐心。"
+   ],
+   [
+    "Obwohl es Konflikte gibt, bleibt der Zusammenhalt stark.",
+    "尽管有冲突，凝聚力仍很强。"
+   ],
+   [
+    "Es wäre gut, sich mehr zu engagieren.",
+    "多参与会更好。"
+   ]
+  ]
+ },
+ {
+  "id": "B1-9",
+  "lvl": "B1",
+  "n": 9,
+  "de": "Bildung",
+  "zh": "教育",
+  "theme": "study",
+  "gram": [
+   "名词化",
+   "宾语从句",
+   "被动语态"
+  ],
+  "phrases": [
+   [
+    "Bildung ist der Schlüssel zum Erfolg.",
+    "教育是成功的关键。"
+   ],
+   [
+    "Das Stipendium ermöglicht mir ein Studium.",
+    "奖学金让我得以求学。"
+   ],
+   [
+    "Die Forschung wird staatlich gefördert.",
+    "研究得到国家资助。"
+   ]
+  ]
+ },
+ {
+  "id": "B1-10",
+  "lvl": "B1",
+  "n": 10,
+  "de": "Zukunft",
+  "zh": "未来",
+  "theme": "tech",
+  "gram": [
+   "将来时",
+   "被动替代形式",
+   "介词",
+   "条件句 falls / sonst"
+  ],
+  "phrases": [
+   [
+    "Die Technik wird sich weiter verändern.",
+    "技术将继续改变。"
+   ],
+   [
+    "Viele Aufgaben lassen sich automatisieren.",
+    "许多任务可以自动化。"
+   ],
+   [
+    "Die Entwicklung bringt Chancen und Risiken.",
+    "发展带来机遇与风险。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-1",
+  "lvl": "B2",
+  "n": 1,
+  "de": "Wissenschaft",
+  "zh": "科学",
+  "theme": "tech",
+  "gram": [
+   "分词定语",
+   "被动语态",
+   "名词化"
+  ],
+  "phrases": [
+   [
+    "Die in der Studie untersuchten Daten sind eindeutig.",
+    "研究中被检验的数据是明确的。"
+   ],
+   [
+    "Die Hypothese lässt sich nicht bestätigen.",
+    "该假设无法被证实。"
+   ],
+   [
+    "Es lässt sich festhalten, dass die Ergebnisse stabil sind.",
+    "可以确定的是结果稳定。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-2",
+  "lvl": "B2",
+  "n": 2,
+  "de": "Klima und Umwelt",
+  "zh": "气候与环境",
+  "theme": "nature",
+  "gram": [
+   "名词化",
+   "被动替代",
+   "逻辑连接"
+  ],
+  "phrases": [
+   [
+    "Die Emissionen müssen deutlich sinken.",
+    "排放必须显著下降。"
+   ],
+   [
+    "Nachhaltigkeit ist zur Voraussetzung geworden.",
+    "可持续性已成为前提。"
+   ],
+   [
+    "Ohne Regulierung wird sich der Verbrauch kaum senken lassen.",
+    "没有监管，消耗很难下降。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-3",
+  "lvl": "B2",
+  "n": 3,
+  "de": "Migration und Gesellschaft",
+  "zh": "移民与社会",
+  "theme": "society",
+  "gram": [
+   "分词定语",
+   "虚拟式",
+   "让步",
+   "分词作状语（Partizip I / II）"
+  ],
+  "phrases": [
+   [
+    "Die von Migration geprägte Gesellschaft ist vielfältig.",
+    "受移民塑造的社会是多元的。"
+   ],
+   [
+    "Zwar gibt es Konflikte, doch die Vielfalt überwiegt.",
+    "虽有冲突，但多样性占主导。"
+   ],
+   [
+    "Es wäre wünschenswert, mehr zu investieren.",
+    "加大投入会更好。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-4",
+  "lvl": "B2",
+  "n": 4,
+  "de": "Digitalisierung",
+  "zh": "数字化",
+  "theme": "tech",
+  "gram": [
+   "被动语态",
+   "情态动词主观用法",
+   "关系从句"
+  ],
+  "phrases": [
+   [
+    "Künstliche Intelligenz dürfte viele Berufe verändern.",
+    "人工智能很可能会改变许多职业。"
+   ],
+   [
+    "Der Datenschutz muss gewährleistet werden.",
+    "必须保障数据保护。"
+   ],
+   [
+    "Wer Daten sammelt, trägt Verantwortung.",
+    "收集数据者负有责任。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-5",
+  "lvl": "B2",
+  "n": 5,
+  "de": "Wirtschaft",
+  "zh": "经济",
+  "theme": "money",
+  "gram": [
+   "图表描述",
+   "逻辑连接",
+   "名词化"
+  ],
+  "phrases": [
+   [
+    "Der Wohlstand ist ungleich verteilt.",
+    "财富分配不均。"
+   ],
+   [
+    "Während die Gewinne steigen, sinken die Löhne.",
+    "利润上升的同时工资下降。"
+   ],
+   [
+    "Der Fachkräftemangel dürfte sich verschärfen.",
+    "人才短缺可能会加剧。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-6",
+  "lvl": "B2",
+  "n": 6,
+  "de": "Bildungssystem",
+  "zh": "教育体系",
+  "theme": "study",
+  "gram": [
+   "虚拟式",
+   "被动替代",
+   "论证结构"
+  ],
+  "phrases": [
+   [
+    "Chancengleichheit lässt sich nur durch frühe Förderung erreichen.",
+    "只有早期支持才能实现机会均等。"
+   ],
+   [
+    "Es ist entscheidend, dass Bildung zugänglich bleibt.",
+    "教育保持可及至关重要。"
+   ],
+   [
+    "Das System muss reformiert werden.",
+    "该体系必须改革。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-7",
+  "lvl": "B2",
+  "n": 7,
+  "de": "Medien und Öffentlichkeit",
+  "zh": "媒体与公共领域",
+  "theme": "media",
+  "gram": [
+   "分词定语",
+   "被动语态",
+   "让步"
+  ],
+  "phrases": [
+   [
+    "Die durch soziale Medien verbreitete Desinformation ist ein Risiko.",
+    "社交媒体传播的虚假信息是一种风险。"
+   ],
+   [
+    "Meinungsfreiheit ist ein hohes Gut, sie hat jedoch Grenzen.",
+    "言论自由是宝贵财富，但有边界。"
+   ],
+   [
+    "Die Reichweite solcher Inhalte ist enorm.",
+    "这类内容的传播范围巨大。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-8",
+  "lvl": "B2",
+  "n": 8,
+  "de": "Gesundheit",
+  "zh": "健康",
+  "theme": "health",
+  "gram": [
+   "名词化",
+   "被动语态",
+   "因果连接"
+  ],
+  "phrases": [
+   [
+    "Die psychische Belastung hat zugenommen.",
+    "心理负担增加了。"
+   ],
+   [
+    "Prävention sollte stärker gefördert werden.",
+    "预防应得到更多支持。"
+   ],
+   [
+    "Daraus folgt, dass das System entlastet werden muss.",
+    "因此必须为体系减负。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-9",
+  "lvl": "B2",
+  "n": 9,
+  "de": "Kunst und Literatur",
+  "zh": "艺术与文学",
+  "theme": "culture",
+  "gram": [
+   "分词定语",
+   "虚拟式",
+   "关系从句"
+  ],
+  "phrases": [
+   [
+    "Der Roman, dessen Autor in Wien lebt, wurde verfilmt.",
+    "作者住在维也纳的这部小说被改编成电影。"
+   ],
+   [
+    "Die Interpretation ist umstritten.",
+    "这一解读有争议。"
+   ],
+   [
+    "Es ließe sich argumentieren, dass die Epoche prägend war.",
+    "可以说那个时代影响深远。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-10",
+  "lvl": "B2",
+  "n": 10,
+  "de": "Geschichte und Erinnerung",
+  "zh": "历史与记忆",
+  "theme": "culture",
+  "gram": [
+   "被动语态",
+   "名词化",
+   "时间从句"
+  ],
+  "phrases": [
+   [
+    "Die Vergangenheit muss aufgearbeitet werden.",
+    "过去必须被反思整理。"
+   ],
+   [
+    "Das Denkmal erinnert an die Opfer.",
+    "纪念碑纪念受害者。"
+   ],
+   [
+    "Nachdem die Mauer gefallen war, veränderte sich die Stadt.",
+    "墙倒塌后，城市发生了变化。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-11",
+  "lvl": "B2",
+  "n": 11,
+  "de": "Sprache und Identität",
+  "zh": "语言与身份",
+  "theme": "language",
+  "gram": [
+   "名词化",
+   "关系从句",
+   "虚拟式"
+  ],
+  "phrases": [
+   [
+    "Sprache prägt die Identität.",
+    "语言塑造身份认同。"
+   ],
+   [
+    "Mehrsprachigkeit wird oft als Vorteil gesehen.",
+    "多语能力常被视为优势。"
+   ],
+   [
+    "Der Dialekt, den man hier spricht, ist schwer zu verstehen.",
+    "这里说的方言很难懂。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-12",
+  "lvl": "B2",
+  "n": 12,
+  "de": "Stadt und Region",
+  "zh": "城市与区域",
+  "theme": "city",
+  "gram": [
+   "被动语态",
+   "分词定语",
+   "图表描述"
+  ],
+  "phrases": [
+   [
+    "Die Infrastruktur muss modernisiert werden.",
+    "基础设施必须现代化。"
+   ],
+   [
+    "Der demografische Wandel stellt Gemeinden vor Herausforderungen.",
+    "人口变化给社区带来挑战。"
+   ],
+   [
+    "Die durch Gentrifizierung verdrängten Mieter brauchen Schutz.",
+    "因士绅化被迫迁走的租客需要保护。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-13",
+  "lvl": "B2",
+  "n": 13,
+  "de": "Globalisierung",
+  "zh": "全球化",
+  "theme": "money",
+  "gram": [
+   "逻辑连接",
+   "名词化",
+   "被动语态"
+  ],
+  "phrases": [
+   [
+    "Die Globalisierung hat Gewinner und Verlierer hervorgebracht.",
+    "全球化造就了赢家和输家。"
+   ],
+   [
+    "Einerseits sinken die Preise, andererseits steigt der Druck.",
+    "一方面价格下降，另一方面压力上升。"
+   ],
+   [
+    "Lieferketten sind verwundbar.",
+    "供应链是脆弱的。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-14",
+  "lvl": "B2",
+  "n": 14,
+  "de": "Ethik und Verantwortung",
+  "zh": "伦理与责任",
+  "theme": "ethics",
+  "gram": [
+   "虚拟式",
+   "名词化",
+   "论证结构"
+  ],
+  "phrases": [
+   [
+    "Jeder trägt Verantwortung für die Folgen.",
+    "每个人都要为后果负责。"
+   ],
+   [
+    "Es wäre unverantwortlich, das Risiko zu ignorieren.",
+    "忽视该风险是不负责任的。"
+   ],
+   [
+    "Ein Kompromiss ist unvermeidlich.",
+    "妥协不可避免。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-15",
+  "lvl": "B2",
+  "n": 15,
+  "de": "Technik und Zukunft",
+  "zh": "技术与未来",
+  "theme": "tech",
+  "gram": [
+   "被动替代",
+   "情态动词",
+   "分词定语"
+  ],
+  "phrases": [
+   [
+    "Das Risiko ist schwer abzuschätzen.",
+    "风险难以评估。"
+   ],
+   [
+    "Der Staat muss Sicherheit gewährleisten.",
+    "国家必须保障安全。"
+   ],
+   [
+    "Ohne Regulierung droht Missbrauch.",
+    "没有监管就有滥用风险。"
+   ]
+  ]
+ },
+ {
+  "id": "B2-16",
+  "lvl": "B2",
+  "n": 16,
+  "de": "TestDaF-Training",
+  "zh": "德福专项",
+  "theme": "study",
+  "gram": [
+   "学术句型",
+   "论证结构",
+   "图表描述"
+  ],
+  "phrases": [
+   [
+    "Die Grafik veranschaulicht die Entwicklung.",
+    "该图表展示了这一发展。"
+   ],
+   [
+    "Zusammenfassend lässt sich festhalten, dass die These belegt ist.",
+    "总之可以确定该论点得到证实。"
+   ],
+   [
+    "Ein wichtiger Aspekt ist, dass die Kosten steigen.",
+    "一个重要方面是成本上升。"
+   ]
+  ]
+ }
+]

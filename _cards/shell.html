@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f1e6d0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="format-detection" content="telephone=no,email=no,address=no">
+<title>Wortkarten · 德语词卡</title>
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<div id="scene">
+<div class="shell">
+  <aside class="rail">
+    <a class="brand" href="#/home">
+      <span class="brand-mark">W</span>
+      <span><b>Wortkarten</b><span>德 语 词 卡</span></span>
+    </a>
+    <nav class="nav" id="railNav">
+      <div class="nav-label">Lernen</div>
+      <a href="#/home" data-r="home"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10.6 12 3.2l9 7.4"/><path d="M5.6 9.6V20.4h12.8V9.6"/><path d="M10 20.4v-5.2h4v5.2"/></svg>今日学习</a>
+      <a href="#/course" data-r="course"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6.7C10.4 5.1 7.7 4.5 4.2 4.5v13.1c3.5 0 6.2.6 7.8 2.2 1.6-1.6 4.3-2.2 7.8-2.2V4.5c-3.5 0-6.2.6-7.8 2.2z"/><path d="M12 6.7v13.1"/></svg>课程</a>
+      <a href="#/level/A1" data-r="level"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.4 3.8h9.1a1.5 1.5 0 0 1 1.5 1.5v10.9"/><path d="M4.6 7.2h9.1a1.5 1.5 0 0 1 1.5 1.5v11.3H6.1a1.5 1.5 0 0 1-1.5-1.5z"/><path d="M7.6 11.4h4.6M7.6 15.2h4.6"/></svg>词库</a>
+      <a href="#/review" data-r="review"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.2 12.4a8.2 8.2 0 1 1-2.7-6.1"/><path d="M20.4 3.6v4.6h-4.6"/></svg>复习</a>
+      <a href="#/grammar" data-r="grammar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6.6h2.2M9.6 6.6h10.4"/><path d="M4 12h2.2M9.6 12h10.4"/><path d="M4 17.4h2.2M9.6 17.4h6.6"/></svg>语法</a>
+      <a href="#/spell" data-r="spell"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.2 19.8l1-4.2L16.4 4.4a1.6 1.6 0 0 1 2.3 0l1 1a1.6 1.6 0 0 1 0 2.3L8.5 18.8z"/><path d="M14.6 6.2l3.2 3.2"/></svg>拼写</a>
+      <a href="#/scenes" data-r="scenes"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.6h16v10.2H9.4L4 19.6z"/><path d="M8 9.4h8M8 12.6h5"/></svg>情景</a>
+      <div class="nav-label">Ich</div>
+      <a href="#/stats" data-r="stats"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.8 20.4h16.4"/><path d="M6.6 20.4v-5.8"/><path d="M12 20.4V9.2"/><path d="M17.4 20.4v-8.2"/></svg>统计</a>
+      <a href="#/settings" data-r="settings"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3.4v2.4M12 18.2v2.4M3.4 12h2.4M18.2 12h2.4M5.9 5.9l1.7 1.7M16.4 16.4l1.7 1.7M18.1 5.9l-1.7 1.7M7.6 16.4l-1.7 1.7"/></svg>设置</a>
+    </nav>
+    <div class="rail-foot">
+      <div class="rail-card">
+        <b>三个光点 = 熟记</b>
+        <div class="small muted" style="line-height:1.6">每个词每轮走三遍：选词义 → 看语境 → 裸回忆。三遍都点“已知”，光点就满，之后按 1/2/4/7/15/30/60/120/240 天间隔复习。</div>
+      </div>
+      <div style="margin-top:12px;line-height:1.6">6316 词 · 50 单元 · 51 个语法专题<br>离线可用，进度存在本机</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="bar">
+      <div class="crumb">Wortkarten / <b id="crumbNow">今日学习</b></div>
+      <div class="bar-right">
+        <span class="pill" title="今天获得的经验值"><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6.1.8-4.5 4.2 1.2 6L12 16.8 6.6 19.6l1.2-6L3.3 9.4l6.1-.8z"/></svg><b id="hudXp">0</b></span>
+        <span class="pill" title="连续学习天数"><svg viewBox="0 0 24 24"><path d="M12 21s6-4.2 6-9a6 6 0 0 0-12 0c0 4.8 6 9 6 9z"/><circle cx="12" cy="11" r="2"/></svg><b id="hudStreak">0</b></span>
+      </div>
+    </header>
+    <div class="wrap" id="view"></div>
+  </main>
+</div>
+
+<nav class="tabbar" id="tabbar">
+  <a href="#/home" data-r="home"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10.6 12 3.2l9 7.4"/><path d="M5.6 9.6V20.4h12.8V9.6"/><path d="M10 20.4v-5.2h4v5.2"/></svg>今日</a>
+  <a href="#/course" data-r="course"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6.7C10.4 5.1 7.7 4.5 4.2 4.5v13.1c3.5 0 6.2.6 7.8 2.2 1.6-1.6 4.3-2.2 7.8-2.2V4.5c-3.5 0-6.2.6-7.8 2.2z"/><path d="M12 6.7v13.1"/></svg>课程</a>
+  <a href="#/level/A1" data-r="level"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.4 3.8h9.1a1.5 1.5 0 0 1 1.5 1.5v10.9"/><path d="M4.6 7.2h9.1a1.5 1.5 0 0 1 1.5 1.5v11.3H6.1a1.5 1.5 0 0 1-1.5-1.5z"/><path d="M7.6 11.4h4.6M7.6 15.2h4.6"/></svg>词库</a>
+  <a href="#/review" data-r="review"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.2 12.4a8.2 8.2 0 1 1-2.7-6.1"/><path d="M20.4 3.6v4.6h-4.6"/></svg>复习</a>
+  <a href="#/grammar" data-r="grammar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6.6h2.2M9.6 6.6h10.4"/><path d="M4 12h2.2M9.6 12h10.4"/><path d="M4 17.4h2.2M9.6 17.4h6.6"/></svg>语法</a>
+  <a href="#/spell" data-r="spell"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.2 19.8l1-4.2L16.4 4.4a1.6 1.6 0 0 1 2.3 0l1 1a1.6 1.6 0 0 1 0 2.3L8.5 18.8z"/><path d="M14.6 6.2l3.2 3.2"/></svg>拼写</a>
+  <a href="#/scenes" data-r="scenes"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.6h16v10.2H9.4L4 19.6z"/><path d="M8 9.4h8M8 12.6h5"/></svg>情景</a>
+  <a href="#/stats" data-r="stats"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.8 20.4h16.4"/><path d="M6.6 20.4v-5.8"/><path d="M12 20.4V9.2"/><path d="M17.4 20.4v-8.2"/></svg>统计</a>
+</nav>
+</div><!-- /#scene -->
+
+<!-- Galaxy Watch6 圆表模式（整屏接管） -->
+<div id="watchView"></div>
+
+<script>
+/*__DATA__*/
+</script>
+<script>
+/*__ENGINE__*/
+</script>
+<script>
+/*__VIEWS__*/
+</script>
+</body>
+</html>

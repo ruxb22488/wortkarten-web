@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper">#F1E6D0</color>
+    <color name="paper_deep">#E8DABF</color>
+    <color name="ink">#1E2A23</color>
+    <color name="green">#2C4A3B</color>
+    <color name="wine">#6D2230</color>
+    <color name="brass">#B08D4F</color>
+    <color name="icon_bg">#E4D4B4</color>
+</resources>
