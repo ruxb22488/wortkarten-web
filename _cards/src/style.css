@@ -854,3 +854,11 @@ body.reader-on .shell{z-index:70}
 .wm-ex{margin-bottom:6px}
 .wm-ex .we-de{display:block;font-family:var(--serif);font-style:italic;font-size:13.5px;line-height:1.45}
 .wm-ex .we-zh{display:block;font-size:12.5px;color:var(--muted)}
+/* ---------- 多义徽章 ---------- */
+.badge.sense{background:#fdf1d8;color:#8a6a2f;border:1px solid #e6cf9e}
+.t-sense-badge{position:absolute;right:8px;bottom:8px;font-style:normal;font-size:10px;letter-spacing:.5px;
+  padding:1px 6px;border-radius:8px;background:rgba(255,255,255,.82);color:#8a6a2f;border:1px solid #e6cf9e}
+/* ---------- 反馈区固定高度：出现「下一题」不再挤动布局 ---------- */
+.lsn-fb{min-height:104px}
+.rdg-fb{min-height:58px;align-items:flex-start}
+@media (max-width:760px){ .lsn-fb{min-height:96px} }

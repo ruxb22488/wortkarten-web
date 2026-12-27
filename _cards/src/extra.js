@@ -57,6 +57,19 @@ function watchRate(g) {
   if (s.i >= s.q.length) { s.done = true; }
   renderWatch();
 }
+/** 退出手表模式：把屏幕形态改回手机，并回到正常界面（设置里还能改回去） */
+function watchExit() {
+  try {
+    WK.state.set.surface = "phone";
+    WK.save();
+  } catch (e) { }
+  WSESSION = null;
+  const h = parseHash();
+  if (h && h.name === "watch") { location.hash = "#/home"; }
+  applySurface();
+  render();
+  if (typeof toast === "function") toast("已退出手表模式，可在设置里改回来");
+}
 function renderWatch() {
   const el = document.getElementById("watchView");
   if (!el) return;
@@ -69,9 +82,12 @@ function renderWatch() {
         '<div class="wt-zh">这一组走完了</div>' +
         '<div class="wt-hint">认识 ' + s.k + ' · 忘了 ' + s.u + '</div>' +
         '<div class="wt-acts"><button class="k" id="wtAgain">再来</button></div>' +
+        '<button class="wt-exit" id="wtExit">✕ 退出</button>' +
       "</div>";
     const b = document.getElementById("wtAgain");
     if (b) b.addEventListener("click", () => { WSESSION = null; watchStart(); });
+    const ex0 = document.getElementById("wtExit");
+    if (ex0) ex0.addEventListener("click", e => { e.stopPropagation(); watchExit(); });
     return;
   }
   const i = s.q[s.i], w = W[i];
@@ -91,6 +107,7 @@ function renderWatch() {
           "</div>"
         : '<div class="wt-dots">' + [0, 1, 2].map(k => "<i" + (k < p ? ' class="on"' : "") + "></i>").join("") + "</div>" +
           '<div class="wt-hint">点一下看词义</div>') +
+      '<button class="wt-exit" id="wtExit">✕ 退出</button>' +
     "</div>";
   const tap = document.getElementById("wtTap");
   if (tap) tap.addEventListener("click", e => {
@@ -100,6 +117,8 @@ function renderWatch() {
   $$("[data-wr]", el).forEach(b => b.addEventListener("click", e => {
     e.stopPropagation(); watchRate(b.getAttribute("data-wr"));
   }));
+  const ex = document.getElementById("wtExit");
+  if (ex) ex.addEventListener("click", e => { e.stopPropagation(); watchExit(); });
 }
 
 /* ---------- 三、同步：打包 / 传输 ---------- */

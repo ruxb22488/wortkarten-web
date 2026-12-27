@@ -582,9 +582,9 @@
     const w = W[i], a = art(w[0]);
     const p = WK.points(WID[i]);
     const u = WK.UNIT[w[5]];
-    const tag = showUnit && u
+    const tag = (showUnit && u
       ? '<span class="badge gray" style="height:17px;font-size:9.5px;padding:0 5px;margin-left:6px">' + u.lvl + "·" + u.n + "</span>"
-      : "";
+      : "") + (((DATA.senses || {})[w[0]]) ? '<span class="badge sense" style="height:17px;font-size:9.5px;padding:0 5px;margin-left:6px">多义</span>' : "");
     return '<div class="wcard" data-word="' + i + '">' +
       '<div class="top"><div class="em">' + esc(w[7] || "📘") + "</div>" +
       '<div style="min-width:0"><div class="w ' + a + '">' + termHTML(w[0]) + tag + "</div>" +
@@ -1617,10 +1617,12 @@
         (s.sel >= 0 && k !== o.correct && k !== s.sel ? " dim" : "") +
         '" data-lc="' + k + '"' + (s.sel >= 0 ? " disabled" : "") + '>' +
         '<span class="num">' + (k + 1) + '</span><span>' + esc(t2) + '</span></button>').join("") + '</div>' +
-      (s.sel < 0 ? "" :
-        '<div class="reveal"><div class="small" style="text-align:center;color:' + (ok ? "var(--green)" : "var(--red)") + ';margin-top:8px">' +
-        (ok ? "✓ 答对了" : "✗ 正确答案：" + esc(o.texts[o.correct])) + '</div>' +
-        '<div class="row" style="justify-content:center;margin-top:8px"><button class="btn btn-primary" id="lsnNext">下一题 →</button></div></div>') +
+      '<div class="lsn-fb">' + (s.sel < 0 ? "" :
+        ok ? ('<div class="reveal">' + ratingHTML("答对了！这个词你有多熟悉？").replace(/data-rate="(\w+)"/g, 'data-lrate="$1"') + '</div>')
+           : ('<div class="reveal"><div class="small" style="text-align:center;color:var(--red)">' +
+              "✗ 正确答案：" + esc(o.texts[o.correct]) + '</div>' +
+              '<div class="row" style="justify-content:center;margin-top:6px"><button class="btn btn-primary" id="lsnNext">下一题 →</button></div></div>')) +
+      '</div>' +
       '</div>';
     $("#lsnPlay", root).addEventListener("click", () => { if (s.round === 2) speak(w[3] || w[0], true); else speak(w[0], true); });
     $$("[data-lc]", root).forEach(b => b.addEventListener("click", () => {
@@ -1628,8 +1630,12 @@
       s.sel = +b.getAttribute("data-lc"); s.asked++; if (s.sel === o.correct) s.score++;
       renderListen(root);
     }));
+    $$("[data-lrate]", root).forEach(b => b.addEventListener("click", () => {
+      WK.gradeWord(WID[i], b.getAttribute("data-lrate"));
+      s.pos++; s.opts = null; s.sel = -1; renderListen(root);
+    }));
     const nx = $("#lsnNext", root);
-    if (nx) nx.addEventListener("click", () => { s.pos++; s.opts = null; renderListen(root); });
+    if (nx) nx.addEventListener("click", () => { s.pos++; s.opts = null; s.sel = -1; renderListen(root); });
   }
 
   /* =========================================================
@@ -1685,10 +1691,10 @@
             (s.sel >= 0 && k !== q.a && k !== s.sel ? " dim" : "") +
             '" data-rc="' + k + '"' + (s.sel >= 0 ? " disabled" : "") + '>' +
             '<b>' + RDG_LETTER[k] + '</b><span>' + esc(x) + '</span></button>').join("") + '</div>' +
-          (s.sel < 0 ? "" :
-            '<div class="rdg-fb"><span class="' + (ok ? "ok" : "no") + '">' + (ok ? "✓ Richtig" : "✗ Richtig ist " + RDG_LETTER[q.a]) + '</span>' +
+          '<div class="rdg-fb">' + (s.sel < 0 ? "" :
+            '<span class="' + (ok ? "ok" : "no") + '">' + (ok ? "✓ Richtig" : "✗ Richtig ist " + RDG_LETTER[q.a]) + '</span>' +
             (q.why ? '<span class="why">' + esc(q.why) + '</span>' : "") +
-            '<button class="btn btn-primary btn-sm" id="rdgNext">Weiter →</button></div>') +
+            '<button class="btn btn-primary btn-sm" id="rdgNext">Weiter →</button>') + '</div>' +
         '</div>' +
       '</div>' +
       '</div>';
@@ -2589,6 +2595,7 @@
           '<div class="tile-face tile-front">' +
             '<div class="po-photo">' +
               (lv ? '<i class="t-lv">' + esc(lv) + '</i>' : '') +
+              (sd ? '<i class="t-sense-badge">多义</i>' : '') +
               '<span class="t-emo">' + esc(w[7] || "") + '</span>' +
               '<span class="t-de">' + termHTML(w[0]) + '</span>' +
               (forms ? '<span class="t-forms">' + esc(forms) + '</span>' : "") +

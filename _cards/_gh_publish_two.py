@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-r"""把 Wortkarten 两个版本发到两个新仓库（v1.4.1）：
+r"""把 Wortkarten 两个版本发到两个新仓库（v1.6.1）：
 
   ruxb22488/wortkarten-web      public   从老仓库 template 生成（HTML + img/ 秒拷），
                                           删掉安卓相关的目录，换成三语 README
   ruxb22488/wortkarten-android  public   Java 源码 + tools + 三语 README + assets/wk.json，
-                                          Release v1.4.1 上传 Wortkarten-1.4.1.apk
+                                          Release v1.6.1 上传 Wortkarten-1.6.1.apk
 
-前置：老仓库已发 v1.4.1（_cards/_gh_publish.py 先跑完，CHANGELOG 里已有 v1.4.1 一节）。
+前置：老仓库已发 v1.6.1（_cards/_gh_publish.py 先跑完，CHANGELOG 里已有 v1.6.1 一节）。
 用法: python _cards/_gh_publish_two.py [--dry]
 """
 import os, sys, io, json, base64, time, argparse
@@ -21,7 +21,7 @@ GH = "https://api.github.com"
 API_OLD = "%s/repos/%s/%s" % (GH, OWNER, OLD)
 API_WEB = "%s/repos/%s/%s" % (GH, OWNER, WEB)
 API_AND = "%s/repos/%s/%s" % (GH, OWNER, AND)
-TAG = "v1.4.1"
+TAG = "v1.6.1"
 
 tok = open(os.path.join(os.path.expanduser("~"), ".gh_wortkarten_token")).read().strip()
 S = requests.Session()
@@ -85,6 +85,7 @@ NATIVE_FILES = [
     ("_build/wk_native/java/com/dsh/wortkarten/ImageActivity.java", "app/src/main/java/com/dsh/wortkarten/ImageActivity.java"),
     ("_build/wk_native/java/com/dsh/wortkarten/StudyActivity.java", "app/src/main/java/com/dsh/wortkarten/StudyActivity.java"),
     ("_build/wk_native/java/com/dsh/wortkarten/Sync.java", "app/src/main/java/com/dsh/wortkarten/Sync.java"),
+    ("_build/wk_native/java/com/dsh/wortkarten/TestActivity.java", "app/src/main/java/com/dsh/wortkarten/TestActivity.java"),
     ("_build/build_wk_native.ps1", "tools/build_apk.ps1"),
     ("_cards/build_native_data.py", "tools/build_native_data.py"),
     ("_build/strip_enclosing.py", "tools/strip_enclosing.py"),
@@ -228,9 +229,9 @@ for src, dst in NATIVE_FILES:
     put_file(dst, data, "Wortkarten %s：%s" % (TAG, dst))
 
 print("android release:")
-_and_assets = [(os.path.join(W, "Wortkarten-1.4.1.apk"), "Wortkarten-1.4.1.apk", "application/vnd.android.package-archive")]
-if os.path.exists(os.path.join(W, "Wortkarten-1.4.1-webview.apk")):
-    _and_assets.append((os.path.join(W, "Wortkarten-1.4.1-webview.apk"), "Wortkarten-1.4.1-webview.apk", "application/vnd.android.package-archive"))
+_and_assets = [(os.path.join(W, "Wortkarten-1.6.1.apk"), "Wortkarten-1.6.1.apk", "application/vnd.android.package-archive")]
+if os.path.exists(os.path.join(W, "Wortkarten-1.6.1-webview.apk")):
+    _and_assets.append((os.path.join(W, "Wortkarten-1.6.1-webview.apk"), "Wortkarten-1.6.1-webview.apk", "application/vnd.android.package-archive"))
 release(API_AND, _and_assets)
 
 print("DONE")
