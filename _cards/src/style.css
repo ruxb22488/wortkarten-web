@@ -862,3 +862,11 @@ body.reader-on .shell{z-index:70}
 .lsn-fb{min-height:104px}
 .rdg-fb{min-height:58px;align-items:flex-start}
 @media (max-width:760px){ .lsn-fb{min-height:96px} }
+
+/* ---------- Dino 听力（听后选择） ---------- */
+.dino-list{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.dino-book{text-align:left;width:100%;cursor:pointer}
+.dino-player{padding:12px 14px}
+.dino-player input[type=range]{accent-color:var(--green)}
+.dino-q{font-size:19px;font-weight:700;line-height:1.35;margin:10px 2px 6px}
+@media (max-width:760px){ .dino-q{font-size:17px} }

@@ -30,6 +30,7 @@
 2. 双击用浏览器打开（Chrome / Edge / Firefox / Safari 都可以，离线可用）
 3. 「看图」功能需要把 `img/` 文件夹放在 HTML 同目录（`img/lib/<书序号>/<页>.webp`）
 4. 听发音：网页版用浏览器的德语语音（系统 TTS）；安卓 App 内置离线语音
+5. 「Dino 听力」需要把 `audio/dino/` 文件夹放在 HTML 同目录（70 段 opus，79 MB；APK 已内置）
 
 ### 构建
 
@@ -72,6 +73,7 @@ node _cards/test/engine.test.cjs
 2. Open it in a browser (Chrome / Edge / Firefox / Safari — works offline)
 3. The image viewer needs the `img/` folder next to the HTML file (`img/lib/<book>/<page>.webp`)
 4. Pronunciation: the web edition uses the browser's German voice (system TTS); the Android app ships offline audio
+5. Dino listening needs the `audio/dino/` folder next to the HTML (70 opus files, 79 MB; already built into the APK)
 
 ### Build
 

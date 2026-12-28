@@ -220,7 +220,7 @@
     home: "今日学习", course: "课程", level: "词库", list: "词库列表", review: "复习", grammar: "语法",
     stats: "统计", settings: "设置", sync: "同步", watch: "手表",
     today: "今日 20 词", spell: "拼写测试", scenes: "情景交际", scene: "情景交际",
-    listen: "听力测试", reading: "阅读理解"
+    listen: "听力测试", reading: "阅读理解", dino: "Dino 听力"
   };
   function parseHash() {
     const raw = (location.hash || "#/home").replace(/^#\/?/, "");
@@ -253,6 +253,7 @@
     if (name === "spell") { setNav("spell"); renderSpell(view); updateHud(); return; }
     if (name === "scenes") { setNav("scenes"); renderScenes(view); updateHud(); return; }
     if (name === "listen") { setNav("listen"); renderListen(view); updateHud(); return; }
+    if (name === "dino") { setNav("home"); renderDino(view); updateHud(); return; }
     if (name === "reading") { setNav("reading"); renderReading(view); updateHud(); return; }
     if (name === "scene" && arg) { setNav("scenes"); renderScene(view, arg); updateHud(); return; }
     if (name === "tiles") { setNav("home"); renderTiles(view); updateHud(); return; }
@@ -358,6 +359,7 @@
         '<div class="row" style="margin-top:10px;flex-wrap:wrap;gap:8px">' +
           '<button class="btn btn-sm btn-brick" id="toSpell">✍️ 拼写测试</button>' +
           '<button class="btn btn-sm btn-brick" id="toListen">🎧 听力测试</button>' +
+          '<button class="btn btn-sm btn-brick" id="toDino">🎬 Dino 听力</button>' +
           '<button class="btn btn-sm btn-brick" id="toReading">📖 阅读理解</button>' +
           '<button class="btn btn-sm" id="toScenes">💬 情景交际</button>' +
           '<button class="btn btn-sm" id="toToday2">📋 今日 20 词</button>' +
@@ -396,6 +398,7 @@
     const t2 = $("#toToday2"); if (t2) t2.addEventListener("click", () => go("#/today"));
     const sp = $("#toSpell"); if (sp) sp.addEventListener("click", () => go("#/spell"));
   const lsnBtn = $("#toListen"); if (lsnBtn) lsnBtn.addEventListener("click", startListen);
+  const dnBtn = $("#toDino"); if (dnBtn) dnBtn.addEventListener("click", () => { DINO = null; go("#/dino"); });
   const rdgBtn = $("#toReading"); if (rdgBtn) rdgBtn.addEventListener("click", startReading);
     const scn = $("#toScenes"); if (scn) scn.addEventListener("click", () => go("#/scenes"));
     const spt = $("#spellToday"); if (spt) spt.addEventListener("click", () => startSpellSession("daily"));
@@ -1554,6 +1557,7 @@
      听力测试（三层）：听词选义 → 听句选义 → 听音选拼写
      ========================================================= */
   let LSN = null, RDG = null;
+  let DINO = null, DINO_A = null, DINO_TICK = null, DINO_ERR = false;
   function pickOptions(correct, pool) {
     const seen = {}; seen[correct] = 1;
     const out = [correct];
@@ -1636,6 +1640,174 @@
     }));
     const nx = $("#lsnNext", root);
     if (nx) nx.addEventListener("click", () => { s.pos++; s.opts = null; s.sel = -1; renderListen(root); });
+  }
+
+  /* =========================================================
+     Dino 听力（听后选择）：7 本短篇故事 · 70 章 · 538 题
+     音频：audio/dino/b<书>c<章>.opus（APK 内置 / 网页版放在 HTML 旁边）
+     ========================================================= */
+  function dinoBooks() { return (DATA.dino && DATA.dino.books) || []; }
+  function dinoBase() { return AUDIO_BASE || "audio/"; }
+  function mmss(sec) {
+    sec = Math.max(0, Math.round(sec || 0));
+    return Math.floor(sec / 60) + ":" + ("0" + (sec % 60)).slice(-2);
+  }
+  function dinoStop() {
+    if (DINO_TICK && typeof clearInterval === "function") { clearInterval(DINO_TICK); }
+    DINO_TICK = null;
+    if (DINO_A) { try { DINO_A.pause(); } catch (e) { } }
+  }
+  function dinoLoad(bi, ci) {
+    dinoStop();
+    DINO_ERR = false;
+    const b = dinoBooks()[bi], c = b && b.ch[ci];
+    if (!c) return;
+    try {
+      DINO_A = new Audio(dinoBase() + c.a);
+      DINO_A.preload = "auto";
+      DINO_A.addEventListener("error", () => { DINO_ERR = true; const e = document.getElementById("dinoErr"); if (e) e.style.display = ""; });
+    } catch (e) { DINO_ERR = true; DINO_A = null; }
+  }
+  function renderDino(root) {
+    const books = dinoBooks();
+    const head = (right) => '<div class="spread"><div class="eyebrow">Hören · Dino</div>' +
+      '<span class="small muted">' + right + "</span></div>";
+    if (!books.length) {
+      root.innerHTML = '<div class="view">' + head("") + '<h1 class="h1">Dino 听力</h1>' +
+        '<p class="lead">没有听力数据。</p></div>';
+      return;
+    }
+    const s = DINO;
+    if (!s) {
+      root.innerHTML = '<div class="view">' + head(books.length + " 本书 · 70 章") +
+        '<h1 class="h1">Dino 听力</h1>' +
+        '<p class="lead">听原书配套朗读，然后做理解题（三选一）。题目取自每章 Übung，答案按书末 Answer Key。</p>' +
+        '<div class="dino-list">' + books.map((b, i) => {
+          let nq = 0; (b.ch || []).forEach(c => { nq += (c.q || []).length; });
+          return '<button class="card click dino-book" data-db="' + i + '">' +
+            '<div class="card-top"><span class="badge">Buch ' + b.id + "</span>" +
+            '<span class="small muted">' + b.ch.length + " 章 · " + nq + " 题</span></div>" +
+            '<div class="de" style="font-size:18px;font-weight:700">' + esc(b.t) + "</div></button>";
+        }).join("") + "</div></div>";
+      $$("[data-db]", root).forEach(b2 => b2.addEventListener("click", () => {
+        DINO = { b: +b2.getAttribute("data-db"), c: -1, qi: 0, sel: -1, score: 0, asked: 0 };
+        renderDino(root);
+      }));
+      return;
+    }
+    const bk = books[s.b];
+    if (s.c < 0) {
+      root.innerHTML = '<div class="view">' + head("Buch " + bk.id) +
+        '<div class="row" style="margin-top:6px"><button class="btn btn-sm" id="dinoBooks">‹ 书目</button></div>' +
+        '<h1 class="h1">' + esc(bk.t) + "</h1>" +
+        '<div class="dino-list">' + bk.ch.map((c, i) =>
+          '<button class="card click dino-book" data-dc="' + i + '">' +
+          '<div class="card-top"><span class="badge">Kapitel ' + c.n + "</span>" +
+          '<span class="small muted">' + mmss(c.d) + " · " + c.q.length + " 题</span></div>" +
+          '<div class="de" style="font-size:17px;font-weight:700">' + esc(c.t) + "</div></button>").join("") +
+        "</div></div>";
+      $("#dinoBooks", root).addEventListener("click", () => { DINO = null; renderDino(root); });
+      $$("[data-dc]", root).forEach(b2 => b2.addEventListener("click", () => {
+        s.c = +b2.getAttribute("data-dc"); s.qi = 0; s.sel = -1; s.score = 0; s.asked = 0;
+        dinoLoad(s.b, s.c);
+        renderDino(root);
+      }));
+      return;
+    }
+    const ch = bk.ch[s.c];
+    const qs = ch.q || [];
+    const q = qs[s.qi];
+    const playLabel = DINO_A && !DINO_A.paused ? "⏸ 暂停" : "▶ 播放";
+    const cur = DINO_A ? DINO_A.currentTime || 0 : 0;
+    const dur = (DINO_A && DINO_A.duration) || ch.d || 0;
+    root.innerHTML = '<div class="view dino-view">' + head("Buch " + bk.id + " · " + (s.c + 1) + " / " + bk.ch.length) +
+      '<div class="row" style="margin-top:6px"><button class="btn btn-sm" id="dinoBack">‹ 章节</button>' +
+      '<span class="small muted" style="margin-left:8px">' + esc(bk.t) + "</span></div>" +
+      '<h1 class="h1">' + ch.n + ". " + esc(ch.t) + "</h1>" +
+      '<div class="card dino-player">' +
+        '<div class="row" style="gap:8px;align-items:center">' +
+          '<button class="btn btn-primary" id="dinoPlay">' + playLabel + "</button>" +
+          '<input type="range" id="dinoSeek" min="0" max="' + Math.round(dur) + '" value="' + Math.round(cur) + '" style="flex:1;min-width:0">' +
+          '<span class="small muted" id="dinoTime">' + mmss(cur) + " / " + mmss(dur) + "</span>" +
+        "</div>" +
+        '<div class="small muted" id="dinoErr"' + (DINO_ERR ? "" : ' style="display:none"') + ">⚠ 找不到音频文件。网页版请把 audio/dino 文件夹放在 HTML 旁边；APK 已内置。</div>" +
+      "</div>" +
+      (q ? (
+        '<div class="small muted" style="margin-top:12px">Frage ' + (s.qi + 1) + " / " + qs.length +
+          "   ·   richtig " + s.score + " / " + s.asked + "</div>" +
+        '<div class="dino-q de">' + esc(q.q) + "</div>" +
+        '<div class="choices">' + q.o.map((t2, k) => {
+          const cls = "choice" + (s.sel === k ? (k === q.a ? " right" : " wrong") : "") +
+            (s.sel >= 0 && k !== s.sel && k === q.a ? " right" : "") +
+            (s.sel >= 0 && k !== q.a && k !== s.sel ? " dim" : "");
+          return '<button class="' + cls + '" data-dq="' + k + '"' + (s.sel >= 0 ? " disabled" : "") + ">" +
+            '<span class="num">' + "abc"[k] + "</span><span>" + esc(t2) + "</span></button>";
+        }).join("") + "</div>" +
+        (s.sel < 0 ? "" :
+          '<div class="reveal" style="margin-top:10px">' +
+          (s.sel === q.a
+            ? '<div class="small" style="text-align:center;color:var(--green,#5E8C4A)">✓ Richtig!</div>'
+            : '<div class="small" style="text-align:center;color:var(--red)">✗ Richtig ist: ' + "abc"[q.a] + ") " + esc(q.o[q.a]) + "</div>") +
+          '<div class="row" style="justify-content:center;margin-top:8px">' +
+          '<button class="btn btn-primary" id="dinoNext">' + (s.qi + 1 >= qs.length ? "看结果 →" : "下一题 →") + "</button></div></div>")
+      ) : (
+        '<div class="card" style="margin-top:12px;text-align:center">' +
+          '<div style="font-size:34px;font-weight:700" class="de">' + s.score + " / " + s.asked + "</div>" +
+          '<div class="small muted">正确率 ' + (s.asked ? Math.round(s.score / s.asked * 100) : 0) + "%</div>" +
+          '<div class="row" style="justify-content:center;margin-top:12px;flex-wrap:wrap">' +
+          '<button class="btn btn-primary" id="dinoAgain">🔁 再听一遍并重做</button>' +
+          (s.c + 1 < bk.ch.length ? '<button class="btn" id="dinoNextCh">下一章 →</button>' : "") +
+          '<button class="btn" id="dinoToList">回章节列表</button></div></div>'
+      )) +
+      "</div>";
+
+    // 事件
+    $("#dinoBack", root).addEventListener("click", () => {
+      dinoStop(); s.c = -1; s.qi = 0; s.sel = -1; s.score = 0; s.asked = 0; renderDino(root);
+    });
+    const pb = $("#dinoPlay", root);
+    pb.addEventListener("click", () => {
+      if (!DINO_A) return;
+      if (DINO_A.paused) { DINO_A.play().catch(() => { DINO_ERR = true; const e = $("#dinoErr", root); if (e) e.style.display = ""; }); pb.textContent = "⏸ 暂停"; }
+      else { DINO_A.pause(); pb.textContent = "▶ 播放"; }
+    });
+    const sk = $("#dinoSeek", root);
+    if (sk) {
+      sk.addEventListener("input", () => { if (DINO_A) { try { DINO_A.currentTime = +sk.value; } catch (e) { } } });
+      sk.addEventListener("change", () => { if (DINO_A) { try { DINO_A.currentTime = +sk.value; } catch (e) { } } });
+    }
+    $$("[data-dq]", root).forEach(b2 => b2.addEventListener("click", () => {
+      if (s.sel >= 0) return;
+      s.sel = +b2.getAttribute("data-dq");
+      s.asked++;
+      if (s.sel === q.a) s.score++;
+      renderDino(root);
+    }));
+    const nx = $("#dinoNext", root);
+    if (nx) nx.addEventListener("click", () => { s.qi++; s.sel = -1; renderDino(root); });
+    const ag = $("#dinoAgain", root);
+    if (ag) ag.addEventListener("click", () => {
+      s.qi = 0; s.sel = -1; s.score = 0; s.asked = 0;
+      if (DINO_A) { try { DINO_A.currentTime = 0; DINO_A.play().catch(() => { }); } catch (e) { } }
+      renderDino(root);
+    });
+    const nch = $("#dinoNextCh", root);
+    if (nch) nch.addEventListener("click", () => {
+      s.c++; s.qi = 0; s.sel = -1; s.score = 0; s.asked = 0;
+      dinoLoad(s.b, s.c); renderDino(root);
+    });
+    const tl = $("#dinoToList", root);
+    if (tl) tl.addEventListener("click", () => { dinoStop(); s.c = -1; s.qi = 0; s.sel = -1; s.score = 0; s.asked = 0; renderDino(root); });
+
+    // 进度刷新
+    if (typeof setInterval !== "function") return;
+    if (DINO_TICK) clearInterval(DINO_TICK);
+    DINO_TICK = setInterval(() => {
+      const a = DINO_A; if (!a) return;
+      const sk2 = $("#dinoSeek", root), tm = $("#dinoTime", root);
+      if (sk2 && a.duration) { sk2.max = Math.round(a.duration); if (document.activeElement !== sk2) sk2.value = Math.round(a.currentTime); }
+      if (tm) tm.textContent = mmss(a.currentTime) + " / " + mmss(a.duration || 0);
+    }, 400);
   }
 
   /* =========================================================

@@ -70,6 +70,7 @@ def main():
         "videos": vids,
         "handbook": handbook,
         "conj": conj,
+        "dino": (rd("DINO.json") if os.path.exists(os.path.join(D, "DINO.json")) else {"books": []}),
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with io.open(OUT, "w", encoding="utf-8") as f:

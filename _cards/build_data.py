@@ -245,6 +245,8 @@ data = {
                if os.path.exists(os.path.join(ROOT, "_cards", "data", "VIDEOS.json")) else []),
     "library": (json.load(io.open(os.path.join(ROOT, "_cards", "data", "LIBRARY.json"), encoding="utf-8"))
                 if os.path.exists(os.path.join(ROOT, "_cards", "data", "LIBRARY.json")) else {"books": [], "handouts": []}),
+    "dino": (json.load(io.open(os.path.join(ROOT, "_cards", "data", "DINO.json"), encoding="utf-8"))
+             if os.path.exists(os.path.join(ROOT, "_cards", "data", "DINO.json")) else {"books": []}),
 }
 
 js = "window.DATA = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n"

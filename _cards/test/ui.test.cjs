@@ -116,7 +116,7 @@ const win = {
   alert: () => { },
   Blob: function () { }, URL: { createObjectURL: () => "blob:", revokeObjectURL() { } },
   FileReader: function () { },
-  setTimeout, clearTimeout, speechSynthesis: null,
+  setTimeout, clearTimeout, setInterval: () => 0, clearInterval: () => { }, speechSynthesis: null,
   innerWidth: 1280, innerHeight: 900
 };
 win.window = win;
@@ -127,6 +127,7 @@ win.self = win;
 const ctx = {
   console, Date, Math, JSON, Set, Map, Object, Array, String, Number, Boolean, RegExp,
   parseInt, parseFloat, isNaN, setTimeout, clearTimeout,
+  setInterval: () => 0, clearInterval: () => { },
   document: doc, window: win, location: win.location,
   localStorage: win.localStorage, SpeechSynthesisUtterance: undefined,
   URL: win.URL, Blob: win.Blob, FileReader: win.FileReader, navigator: { language: "zh-CN" }
@@ -651,6 +652,28 @@ const us4 = doc.querySelector('[data-ustep="3"]');
 if (us4) us4.click();
 ok("第 4 步是三层测试入口", html().includes("unitQuiz") && html().includes("三层测试"));
 route("#/library");
+
+console.log("\n== Dino 听力（听后选择） ==");
+ok("Dino 数据：7 本 · 70 章 · 538 题", (() => {
+  const bs = (WK.DATA.dino || {}).books || [];
+  const chs = bs.reduce((a, b) => a + b.ch.length, 0);
+  const qs = bs.reduce((a, b) => a + b.ch.reduce((c, x) => c + x.q.length, 0), 0);
+  return bs.length === 7 && chs === 70 && qs === 538;
+})());
+ok("Dino 每题答案下标合法", ((WK.DATA.dino || {}).books || []).every(b => b.ch.every(c => c.q.every(q => q.a >= 0 && q.a < q.o.length && q.o.length >= 2))));
+ok("Dino 每章有音频名和时长", ((WK.DATA.dino || {}).books || []).every(b => b.ch.every(c => /^dino\/b\d+c\d+\.opus$/.test(c.a) && c.d > 30)));
+route("#/home");
+ok("首页有 Dino 听力入口", html().includes("toDino"));
+route("#/dino");
+ok("Dino 首页列出 7 本书", (html().match(/data-db=/g) || []).length === 7);
+const db0 = doc.querySelector('[data-db="0"]'); if (db0) db0.click();
+ok("Dino 书里有 10 章", (html().match(/data-dc=/g) || []).length === 10);
+const dc0 = doc.querySelector('[data-dc="0"]'); if (dc0) dc0.click();
+ok("Dino 章节页有播放器 + 题干 + 3 个选项", html().includes("dinoPlay") && html().includes("dino-q") && (html().match(/data-dq=/g) || []).length === 3);
+const dq0 = doc.querySelector('[data-dq="0"]'); if (dq0) dq0.click();
+ok("Dino 答完给对错反馈", html().includes("Richtig"));
+const dnx = doc.querySelector("#dinoNext"); if (dnx) dnx.click();
+ok("Dino 能进下一题", html().includes("Frage 2 /"));
 
 console.log("\n结果：" + pass + " 通过 / " + fail + " 失败");
 process.exit(fail ? 1 : 0);
