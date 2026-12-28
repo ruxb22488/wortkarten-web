@@ -22,6 +22,7 @@
 | 每日 20 词 | 到期复习词 + 新词，当天稳定；可设置每次学 5 / 10 / 15 / 20 词 |
 | 拼写测试 | 看中文写德语，支持提示 / 听发音 / 看答案 / 错词重测 |
 | 情景交际 | 16 个 A1–B1 生活场景，含对话、句型与选择题 |
+| Dino 听力 | `#/dino`：听后选择。7 本短篇故事（70 章）配套朗读，每章听完做 3 选 1 理解题，共 538 题；网页版把 `audio/dino/` 放在 HTML 旁边即可播放 |
 
 ### 使用
 
@@ -63,6 +64,7 @@ node _cards/test/engine.test.cjs
 | Daily 20 words | Due review words + new words, stable for the day; choose 5 / 10 / 15 / 20 words per session |
 | Spelling test | Type the German for a Chinese prompt; hints, audio, show answer, retry wrong words |
 | Everyday scenes | 16 A1–B1 situations with dialogues, sentence patterns and multiple-choice questions |
+| Dino listening | `#/dino`: listen then choose. 7 short-story books (70 chapters) with narration and 538 three-way comprehension questions; put `audio/dino/` next to the HTML |
 
 ### How to use
 
@@ -104,6 +106,7 @@ node _cards/test/engine.test.cjs
 | Täglich 20 Wörter | Fällige Wiederholungen + neue Wörter, für den Tag stabil; 5 / 10 / 15 / 20 Wörter pro Runde wählbar |
 | Diktat-Test | Deutsch zu chinesischer Vorgabe schreiben; Hinweis, Aussprache, Lösung anzeigen, falsche Wörter wiederholen |
 | Alltagsszenen | 16 Situationen (A1–B1) mit Dialogen, Satzmustern und Multiple-Choice-Fragen |
+| Dino Hörverstehen | `#/dino`: Hören und auswählen. 7 Kurzgeschichten-Bände (70 Kapitel) mit Vertonung und 538 Dreifach-Verständnisfragen; Web-Version: `audio/dino/` neben die HTML legen |
 
 ### Verwendung
 
